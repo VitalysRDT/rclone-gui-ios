@@ -57,11 +57,8 @@ Frameworks/RcloneKit.xcframework/
 
 RcloneFileProviderUI/RcloneKit.xcframework/
 
-# --- Local AI/browser/compiler work files -------------------------------
-.claude/
-.playwright-mcp/
+# --- Local compiler work files ------------------------------------------
 Rclone GUI.xcodeproj/-Xcc/
-mem0_payload_*.json
 /vitrine-topup-430.png
 
 # Stale Finder conflict copies; Fastlane only consumes the canonical filenames.
