@@ -73,7 +73,7 @@ public actor MediaCacheService {
 
         // PRÉFÉRÉ : télécharger via le bridge loopback HTTP + URLSession natif,
         // PAS via operations/copyfile + polling job/status. Le copyfile + le poll
-        // saturent le pont RC de librclone et FIGENT l'app (cf. revue multi-IA) ;
+        // saturent le pont RC de librclone et FIGENT l'app ;
         // le bridge sert le fichier en un GET séquentiel et iOS gère l'écriture
         // disque + la backpressure côté noyau → plus de contention RPC.
         do {
