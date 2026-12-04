@@ -8,6 +8,10 @@ Since December 2026 the website (`docs/`) is served by Dokploy, on the server th
 - `/api/` on the same address is the API of the forum and the trial codes (repository `rclone-gui-trial`), routed by Dokploy to its own container. The pages call it at `https://rclone.rougetet.com/api/…`.
 - `share.rclone.rougetet.com` is its own repository, `rclone-sealed-share-web`.
 
+## Cloudflare's browser cache
+
+Cloudflare rewrites the cache lifetime of the static files whose names never change (`app.js`, `forum.js`, `icon.png`, `lib/*.js`): visitors receive `max-age=14400` instead of the `max-age=0` sent by nginx (the zone's "Browser Cache TTL" setting, seen on 2026-12-04). The HTML pages keep `max-age=0`. So after a change of `docs/*.js`, a visitor who came in the last 4 hours can get the new page with the old script. Until the zone's setting is changed to respect the server's headers, change the address of the script in the page when its behaviour changes (`app.js?v=…`): purging Cloudflare's cache does not reach the copies already in browsers.
+
 ## Tests
 
 ```sh
