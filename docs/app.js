@@ -3,7 +3,7 @@
   var APP_ID = "6770088773";
   var APP_STORE_URL = "https://apps.apple.com/app/id" + APP_ID;
   var GITHUB_URL = "https://github.com/VitalysRDT/rclone-gui-ios";
-  var CLAIM_API = "https://rclone-gui-trial.vercel.app/api/claim";
+  var CLAIM_API = "https://rclone.rougetet.com/api/claim";
   var ACCENT = "#7C3AED";
   var ACCENT_DEEP = "#5B21B6";
   var ACCENT_SOFT = "rgba(124, 58, 237, 0.18)";

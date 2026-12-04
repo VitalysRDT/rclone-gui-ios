@@ -6,7 +6,8 @@
    and no runtime transform. See docs/README-build.md.
    ════════════════════════════════════════════════════════════════════ */
 
-const API = 'https://rclone-gui-trial.vercel.app/api/forum';
+// Servi sous /api par le même serveur que ce site (Dokploy, dépôt rclone-gui-trial).
+const API = 'https://rclone.rougetet.com/api/forum';
 const GITHUB_URL = 'https://github.com/VitalysRDT/rclone-gui-ios';
 const ACCENT = '#7C3AED';
 

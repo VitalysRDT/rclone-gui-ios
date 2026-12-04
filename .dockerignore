@@ -1,0 +1,5 @@
+# Only web/Dockerfile builds from here (the website, on Dokploy): keep the
+# context to what it copies, never the iOS sources.
+*
+!docs/
+!web/
