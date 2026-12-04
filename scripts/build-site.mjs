@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Compiles the showcase site's JSX sources to the plain JS the pages load.
 //
-// docs/ is served as-is by GitHub Pages: no bundler at runtime, no CDN and no
+// docs/ is served as-is (nginx on Dokploy, see web/): no bundler at runtime, no CDN and no
 // Babel in the browser. Every docs/*.src.jsx is compiled ahead of time to the
 // matching docs/*.js (React.createElement calls, classic JSX runtime), which is
 // what index.html and forum.html load next to docs/lib/react*.js.

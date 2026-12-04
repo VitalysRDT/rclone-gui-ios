@@ -1,6 +1,6 @@
 (() => {
   // docs/forum.src.jsx
-  var API = "https://rclone-gui-trial.vercel.app/api/forum";
+  var API = "https://rclone.rougetet.com/api/forum";
   var GITHUB_URL = "https://github.com/VitalysRDT/rclone-gui-ios";
   var LIMITS = { title: 120, body: 4e3, author: 32 };
   var KINDS = ["idea", "bug", "question"];

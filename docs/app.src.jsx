@@ -6,7 +6,8 @@ const APP_ID        = '6770088773';
 const APP_STORE_URL = 'https://apps.apple.com/app/id' + APP_ID;
 const GITHUB_URL    = 'https://github.com/VitalysRDT/rclone-gui-ios';
 // Backend qui distribue 1 code par utilisateur (les codes ne sont JAMAIS dans cette page).
-const CLAIM_API     = 'https://rclone-gui-trial.vercel.app/api/claim';
+// Servi sous /api par le même serveur que ce site (Dokploy, dépôt rclone-gui-trial).
+const CLAIM_API     = 'https://rclone.rougetet.com/api/claim';
 
 /* ════════════════════════════════════════════════════════════════════
    Design system (repris du handoff design — DesignSystem.swift)
