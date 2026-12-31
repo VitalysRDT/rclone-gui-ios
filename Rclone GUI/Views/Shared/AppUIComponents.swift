@@ -214,28 +214,41 @@ struct AppActionTile: View {
     var tint: Color = .accentColor
 
     var body: some View {
-        HStack(spacing: 12) {
+        // On narrow tiles (iPhone Duo, where the side bars take width) drop the
+        // chevron rather than truncate the title.
+        ViewThatFits(in: .horizontal) {
+            row(showsChevron: true)
+            row(showsChevron: false)
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .appGlassSurface(cornerRadius: AppSurface.compactCornerRadius, interactive: true)
+        .accessibilityElement(children: .combine)
+    }
+
+    private func row(showsChevron: Bool) -> some View {
+        HStack(spacing: showsChevron ? 12 : 10) {
             AppIconTile(systemImage: systemImage, tint: tint, size: 42, iconSize: .body, filled: true)
             VStack(alignment: .leading, spacing: 3) {
                 Text(title)
                     .font(.subheadline.weight(.semibold))
                     .foregroundStyle(.primary)
                     .lineLimit(1)
+                    .minimumScaleFactor(0.75)
+                // Zero ideal width: only the title decides which row fits.
                 Text(subtitle)
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .lineLimit(2)
+                    .frame(minWidth: 0, idealWidth: 0, maxWidth: .infinity, alignment: .leading)
             }
-            Spacer(minLength: 8)
-            Image(systemName: "chevron.right")
-                .font(.caption.weight(.bold))
-                .foregroundStyle(.tertiary)
-                .accessibilityHidden(true)
+            if showsChevron {
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(.tertiary)
+                    .accessibilityHidden(true)
+            }
         }
-        .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .appGlassSurface(cornerRadius: AppSurface.compactCornerRadius, interactive: true)
-        .accessibilityElement(children: .combine)
     }
 }
 

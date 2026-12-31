@@ -15,8 +15,8 @@ import UIKit
 struct MainTabView: View {
     @State private var selection: Tab
     /// Lecteur audio persistant : possède l'AVPlayer audio, survit à la
-    /// navigation. La mini-barre est ajoutée en safeAreaInset bas (au-dessus de
-    /// la TabView sur iOS, sous le contenu sur macOS).
+    /// navigation. La mini-barre est l'accessoire bas de la TabView sur iOS, et un
+    /// safeAreaInset sous le contenu sur macOS.
     @StateObject private var audioPlayer = AudioPlaybackCoordinator()
     @Environment(\.scenePhase) private var scenePhase
     // Explicit navigation path for the Files tab so a debug screenshot launch
@@ -84,9 +84,11 @@ struct MainTabView: View {
     var body: some View {
         rootContent
             .environmentObject(audioPlayer)
+            #if os(macOS)
             .safeAreaInset(edge: .bottom) {
                 AudioMiniBar().environmentObject(audioPlayer)
             }
+            #endif
             .onChange(of: scenePhase) { _, phase in
                 // Réglage « audio en arrière-plan » désactivé → on met en pause
                 // le mini-lecteur au passage en fond.
@@ -128,6 +130,11 @@ struct MainTabView: View {
                     }
                     .tag(tab)
             }
+        }
+        // System accessory rather than a bottom inset: an inset covers the
+        // vertical tab bar on iPhone Duo and isn't seen by pushed views.
+        .tabViewBottomAccessory(isEnabled: audioPlayer.isActive) {
+            AudioMiniBar().environmentObject(audioPlayer)
         }
         .onReceive(NotificationCenter.default.publisher(for: .rgOpenRemote)) { handleOpenRemote($0) }
         #if DEBUG

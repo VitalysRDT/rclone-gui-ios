@@ -119,8 +119,10 @@ struct AudioMiniBar: View {
                 .padding(.horizontal, 12)
                 .padding(.vertical, 6)
             }
+            #if os(macOS)
             .background(.bar)
             .overlay(alignment: .top) { Divider() }
+            #endif
             .sheet(isPresented: $showFullPlayer) {
                 AudioPlayerSheet().environmentObject(audio)
             }

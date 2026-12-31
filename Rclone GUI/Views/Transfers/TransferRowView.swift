@@ -31,6 +31,8 @@ struct TransferRowView: View {
                         Text(transportBadgeTitle)
                             .font(.system(size: 9, weight: .bold))
                             .tracking(0.4)
+                            .lineLimit(1)
+                            .fixedSize()
                             .foregroundStyle(transportBadgeTint)
                             .padding(.horizontal, 4)
                             .padding(.vertical, 1)
