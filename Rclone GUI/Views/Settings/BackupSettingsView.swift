@@ -27,7 +27,7 @@ struct BackupSettingsView: View {
                         excludeFromBackup = newValue
                         let ok = BackupExclusionManager.apply(excluded: newValue)
                         if !ok {
-                            transientMessage = "Certaines données n'ont pas pu être marquées. Réessaie ; si ça persiste, c'est sans danger pour l'app."
+                            transientMessage = String(localized: "Certaines données n'ont pas pu être marquées. Réessaie ; si ça persiste, c'est sans danger pour l'app.")
                         }
                     }
                 )) {

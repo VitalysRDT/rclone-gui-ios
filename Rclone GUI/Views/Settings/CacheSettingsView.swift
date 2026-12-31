@@ -92,7 +92,7 @@ struct CacheSettingsView: View {
         defer { purging = false }
         do {
             try await MediaCacheService.shared.purge()
-            success = "Cache effacé."
+            success = String(localized: "Cache effacé.")
             error = nil
         } catch {
             self.error = error.localizedDescription

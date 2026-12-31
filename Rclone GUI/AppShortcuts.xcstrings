@@ -132,6 +132,14 @@
             ]
           }
         },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Pause ${applicationName} transfers"
+            ]
+          }
+        },
         "es" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -297,6 +305,14 @@
             ]
           }
         },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Resume ${applicationName} transfers"
+            ]
+          }
+        },
         "es" : {
           "stringSet" : {
             "state" : "machine_translated",
@@ -352,6 +368,15 @@
             "values" : [
               "Meine Fotos mit ${applicationName} sichern",
               "Fotosicherung in ${applicationName} starten"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Back up my photos with ${applicationName}",
+              "Start the ${applicationName} photo backup"
             ]
           }
         },

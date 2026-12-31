@@ -218,13 +218,13 @@ struct TransferRowView: View {
         }
         let basename = (transfer.destinationPath.isEmpty ? transfer.sourcePath : transfer.destinationPath) as NSString
         let title = basename.lastPathComponent
-        return title.isEmpty ? "Transfert" : title
+        return title.isEmpty ? String(localized: "Transfert") : title
     }
 
     private var displaySubtitle: String {
         let route: String
         if transfer.sourceKind == .photoLibrary {
-            route = "photothèque → \(photoDestinationLabel)"
+            route = String(localized: "photothèque → \(photoDestinationLabel)")
         } else {
             switch transfer.kind {
             case .download:
@@ -236,7 +236,7 @@ struct TransferRowView: View {
                 let dst = transfer.destinationRemote ?? "?"
                 route = "\(src) → \(dst)"
             case .delete:
-                route = "Supprimer dans \(transfer.sourceRemote ?? "?")"
+                route = String(localized: "Supprimer dans \(transfer.sourceRemote ?? "?")")
             }
         }
         return "\(route) · \(relativeDate(transfer.startedAt))"
@@ -249,7 +249,7 @@ struct TransferRowView: View {
     }
 
     private var progressText: String {
-        "\(formatBytes(clampedBytesTransferred)) sur \(formatBytes(transfer.bytesTotal))"
+        String(localized: "\(formatBytes(clampedBytesTransferred)) sur \(formatBytes(transfer.bytesTotal))")
     }
 
     private var clampedBytesTransferred: Int64 {
@@ -307,18 +307,18 @@ struct TransferRowView: View {
     private var accessibilityText: String {
         let action: String
         if transfer.sourceKind == .photoLibrary {
-            action = "Synchronisation PhotoSync"
+            action = String(localized: "Synchronisation PhotoSync")
         } else {
             switch transfer.kind {
-            case .download: action = "Téléchargement"
-            case .upload: action = "Upload"
-            case .move: action = "Déplacement"
-            case .copy: action = "Copie"
-            case .sync: action = "Synchronisation"
-            case .delete: action = "Suppression"
+            case .download: action = String(localized: "Téléchargement")
+            case .upload: action = String(localized: "Upload")
+            case .move: action = String(localized: "Déplacement")
+            case .copy: action = String(localized: "Copie")
+            case .sync: action = String(localized: "Synchronisation")
+            case .delete: action = String(localized: "Suppression")
             }
         }
-        return "\(action) de \(displayTitle), \(transfer.status.rawValue)"
+        return String(localized: "\(action) de \(displayTitle), \(transfer.status.rawValue)")
     }
 
     private var photoDestinationLabel: String {

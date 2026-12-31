@@ -45,11 +45,11 @@ public actor BridgeFolderDownloader {
         public var errorDescription: String? {
             switch self {
             case .emptyFolder(let remote, let path):
-                return "Dossier vide ou inaccessible : \(remote):\(path)"
+                return String(localized: "Dossier vide ou inaccessible : \(remote):\(path)")
             case .listingFailed(let remote, let path, let err):
-                return "Listing impossible pour \(remote):\(path) — \(err.localizedDescription)"
+                return String(localized: "Listing impossible pour \(remote):\(path) — \(err.localizedDescription)")
             case .workerFailed(let file, let err):
-                return "Échec du téléchargement de \(file) — \(err.localizedDescription)"
+                return String(localized: "Échec du téléchargement de \(file) — \(err.localizedDescription)")
             }
         }
     }

@@ -121,20 +121,20 @@ extension PhotoSyncService {
 
         let content = UNMutableNotificationContent()
         if let reason = abortedReason {
-            content.title = "Synchro Photos interrompue"
+            content.title = String(localized: "Synchro Photos interrompue")
             content.body = reason
         } else {
-            content.title = "Synchro Photos terminée"
+            content.title = String(localized: "Synchro Photos terminée")
             if failed == 0 {
                 content.body = uploaded == 1
-                    ? "1 photo sauvegardée."
-                    : "\(uploaded) photos sauvegardées."
+                    ? String(localized: "1 photo sauvegardée.")
+                    : String(localized: "\(uploaded) photos sauvegardées.")
             } else if uploaded == 0 {
                 content.body = failed == 1
-                    ? "1 échec — voir les détails dans Rclone GUI."
-                    : "\(failed) échecs — voir les détails dans Rclone GUI."
+                    ? String(localized: "1 échec — voir les détails dans Rclone GUI.")
+                    : String(localized: "\(failed) échecs — voir les détails dans Rclone GUI.")
             } else {
-                content.body = "\(uploaded) sauvegardée(s), \(failed) échec(s)."
+                content.body = String(localized: "\(uploaded) sauvegardée(s), \(failed) échec(s).")
             }
         }
         content.sound = .default

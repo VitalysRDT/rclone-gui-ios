@@ -16,9 +16,9 @@ public enum LocalConflictPolicy: String, CaseIterable, Identifiable, Sendable {
 
     public var label: String {
         switch self {
-        case .keepBoth: return "Garder les deux"
-        case .replace: return "Remplacer"
-        case .skip: return "Ignorer"
+        case .keepBoth: return String(localized: "Garder les deux")
+        case .replace: return String(localized: "Remplacer")
+        case .skip: return String(localized: "Ignorer")
         }
     }
 }

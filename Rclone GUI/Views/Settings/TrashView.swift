@@ -153,10 +153,10 @@ struct TrashView: View {
         defer { workingEntryID = nil }
         do {
             try await TrashService.shared.restore(entry)
-            transientMessage = "« \(entry.originalName) » restauré."
+            transientMessage = String(localized: "« \(entry.originalName) » restauré.")
             hapticSuccessTrigger &+= 1
         } catch {
-            transientMessage = "Échec de restauration : \(error.localizedDescription)"
+            transientMessage = String(localized: "Échec de restauration : \(error.localizedDescription)")
             hapticWarningTrigger &+= 1
         }
     }
@@ -168,7 +168,7 @@ struct TrashView: View {
             try await TrashService.shared.permanentlyDelete(entry)
             hapticWarningTrigger &+= 1
         } catch {
-            transientMessage = "Échec de suppression : \(error.localizedDescription)"
+            transientMessage = String(localized: "Échec de suppression : \(error.localizedDescription)")
             hapticWarningTrigger &+= 1
         }
     }
@@ -176,8 +176,8 @@ struct TrashView: View {
     private func emptyAll() async {
         let purged = await TrashService.shared.emptyAll()
         transientMessage = purged > 0
-            ? "\(purged) élément\(purged > 1 ? "s" : "") supprimé\(purged > 1 ? "s" : "") définitivement."
-            : "Aucun élément n'a pu être supprimé."
+            ? String(localized: "\(purged) élément(s) supprimé(s) définitivement.")
+            : String(localized: "Aucun élément n'a pu être supprimé.")
         hapticWarningTrigger &+= 1
     }
 }

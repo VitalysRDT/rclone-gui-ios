@@ -356,7 +356,7 @@ struct HandoffSendView: View {
             showShare = true
             #endif
         } catch {
-            self.error = "Impossible de préparer le fichier : \(error.localizedDescription)"
+            self.error = String(localized: "Impossible de préparer le fichier : \(error.localizedDescription)")
         }
     }
 
@@ -370,7 +370,7 @@ struct HandoffSendView: View {
             ]
         )
         #endif
-        toast = AppToast(title: "Payload copié (expire dans 1 h)", severity: .success)
+        toast = AppToast(title: String(localized: "Payload copié (expire dans 1 h)"), severity: .success)
     }
 
     private func saveToFiles() {
@@ -384,7 +384,7 @@ struct HandoffSendView: View {
             showShare = true
             #endif
         } catch {
-            self.error = "Écriture impossible : \(error.localizedDescription)"
+            self.error = String(localized: "Écriture impossible : \(error.localizedDescription)")
         }
     }
 
@@ -401,7 +401,7 @@ struct HandoffSendView: View {
             .first(where: { $0.activationState == .foregroundActive }),
               let root = scene.windows.first(where: { $0.isKeyWindow })?.rootViewController
         else {
-            self.error = "Impossible d'ouvrir le partage : aucune fenêtre active."
+            self.error = String(localized: "Impossible d'ouvrir le partage : aucune fenêtre active.")
             return
         }
         var top = root

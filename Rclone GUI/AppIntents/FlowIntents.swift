@@ -35,8 +35,8 @@ public struct RunPhotoSyncIntent: AppIntent {
         let done = summary.completedCount
         let failed = summary.failedCount
         let msg = failed > 0
-            ? "Sauvegarde photos lancée — \(done) envoyée(s), \(failed) à revoir."
-            : "Sauvegarde photos lancée — \(done) élément(s) traité(s)."
+            ? String(localized: "Sauvegarde photos lancée — \(done) envoyée(s), \(failed) à revoir.")
+            : String(localized: "Sauvegarde photos lancée — \(done) élément(s) traité(s).")
         return .result(dialog: IntentDialog(stringLiteral: msg))
     }
 }

@@ -1111,13 +1111,13 @@ private struct TransferringFileRow: View {
         var parts: [String] = [displayName]
         if file.bytesTotal > 0 {
             let pct = Int((Double(file.bytesTransferred) / Double(file.bytesTotal) * 100).rounded())
-            parts.append("\(pct) pour cent")
+            parts.append(String(localized: "\(pct) pour cent"))
         }
         if file.speedBytesPerSec > 1 {
-            parts.append("débit \(PhotoSyncFormat.throughput(file.speedBytesPerSec))")
+            parts.append(String(localized: "débit \(PhotoSyncFormat.throughput(file.speedBytesPerSec))"))
         }
         if let eta = file.etaSeconds, eta > 0 {
-            parts.append("ETA \(eta) secondes")
+            parts.append(String(localized: "ETA \(eta) secondes"))
         }
         return parts.joined(separator: ", ")
     }

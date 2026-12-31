@@ -15,6 +15,10 @@ import Testing
 
 @Suite("PhotoSync — visibilité des .skipped")
 struct PhotoSyncSkippedTests {
+    // Expected words in the language the tests run in.
+    private var skippedWord: String { String(localized: "ignorées") }
+    private var remainingWord: String { String(localized: " · \(0) restantes").filter(\.isLetter) }
+
 
     private func summary(
         indexed: Int, pending: Int, active: Int,
@@ -65,8 +69,8 @@ struct PhotoSyncSkippedTests {
         // NB : on n'assert pas le « 2600 / 3000 » littéral — String(localized:)
         // insère un séparateur de milliers dépendant de la locale (« 2 600 »).
         let label = s.displayLabel
-        #expect(label.contains("ignorées"))
-        #expect(!label.contains("restantes"))
+        #expect(label.contains(skippedWord))
+        #expect(!label.contains(remainingWord))
     }
 
     @Test("Sans ignorées, libellé inchangé (pas de bruit)")
@@ -74,8 +78,8 @@ struct PhotoSyncSkippedTests {
         let s = summary(indexed: 100, pending: 10, active: 0, completed: 90, failed: 0, skipped: 0)
         let label = s.displayLabel
         #expect(label.contains("90 / 100"))
-        #expect(label.contains("10 restantes"))
-        #expect(!label.contains("ignorées"))
+        #expect(label.contains(String(localized: " · \(10) restantes")))
+        #expect(!label.contains(skippedWord))
     }
 
     @Test("Échecs comptés dans les restantes (récupérables), pas les ignorées")
@@ -83,7 +87,7 @@ struct PhotoSyncSkippedTests {
         let s = summary(indexed: 100, pending: 0, active: 0, completed: 80, failed: 15, skipped: 5)
         #expect(s.outstandingCount == 15)
         let label = s.displayLabel
-        #expect(label.contains("15 restantes"))
-        #expect(label.contains("5 ignorées"))
+        #expect(label.contains(String(localized: " · \(15) restantes")))
+        #expect(label.contains(String(localized: " · \(5) ignorées")))
     }
 }

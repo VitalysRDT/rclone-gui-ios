@@ -270,7 +270,7 @@ struct PhotoSyncSettingsView: View {
                     // D7 : a11y unifiée sur le bloc verify
                     .accessibilityElement(children: .combine)
                     .accessibilityLabel(
-                        "Vérification d'intégrité, \(vp.verified) vérifiés, \(vp.missing) manquants, \(vp.mismatch) hash différents, \(vp.unsupported) non vérifiables sur \(vp.totalToCheck) au total"
+                        String(localized: "Vérification d'intégrité, \(vp.verified) vérifiés, \(vp.missing) manquants, \(vp.mismatch) hash différents, \(vp.unsupported) non vérifiables sur \(vp.totalToCheck) au total")
                     )
                 }
             } header: {
@@ -422,7 +422,7 @@ struct PhotoSyncSettingsView: View {
             requiresPower: requiresPower,
             allowsCellular: allowsCellular
         )
-        message = "Configuration enregistrée."
+        message = String(localized: "Configuration enregistrée.")
     }
 
     private func syncNow() async {
@@ -433,9 +433,9 @@ struct PhotoSyncSettingsView: View {
         applySummary(summary)
         reloadRecentAssets()
         if summary.isLimitedAccess {
-            message = "Synchro lancée pour les \(summary.visibleAssetCount) photos autorisées. L'accès Photos est limité."
+            message = String(localized: "Synchro lancée pour les \(summary.visibleAssetCount) photos autorisées. L'accès Photos est limité.")
         } else {
-            message = "Synchro complète lancée. \(summary.enqueuedCount) ajoutés à la file, \(summary.pendingCount) en attente."
+            message = String(localized: "Synchro complète lancée. \(summary.enqueuedCount) ajoutés à la file, \(summary.pendingCount) en attente.")
         }
     }
 
@@ -486,15 +486,15 @@ struct PhotoSyncSettingsView: View {
         isSyncing = false
         await reloadStats()
         message = removed == 0
-            ? "Synchronisation annulée. La file locale est vide."
-            : "Synchronisation annulée. \(removed) élément(s) retiré(s) de la file locale. Les fichiers distants sont conservés."
+            ? String(localized: "Synchronisation annulée. La file locale est vide.")
+            : String(localized: "Synchronisation annulée. \(removed) élément(s) retiré(s) de la file locale. Les fichiers distants sont conservés.")
         isCancelling = false
     }
 
     private func retryFailed() async {
         let recycled = await PhotoSyncService.shared.retryFailedAssets()
         if recycled > 0 {
-            message = "\(recycled) photo(s) remise(s) en file."
+            message = String(localized: "\(recycled) photo(s) remise(s) en file.")
         }
         await reloadStats()
     }
@@ -502,7 +502,7 @@ struct PhotoSyncSettingsView: View {
     private func retrySkipped() async {
         let recycled = await PhotoSyncService.shared.retrySkippedAssets()
         if recycled > 0 {
-            message = "\(recycled) photo(s) ignorée(s) remise(s) en file."
+            message = String(localized: "\(recycled) photo(s) ignorée(s) remise(s) en file.")
         }
         await reloadStats()
     }
@@ -510,7 +510,7 @@ struct PhotoSyncSettingsView: View {
     private func clearFailed() async {
         let removed = PhotoSyncService.shared.clearFailedAssets()
         if removed > 0 {
-            message = "\(removed) échec(s) supprimé(s) de l'historique."
+            message = String(localized: "\(removed) échec(s) supprimé(s) de l'historique.")
         }
         await reloadStats()
     }
@@ -526,10 +526,10 @@ struct PhotoSyncSettingsView: View {
         if let vp = verifyProgress, !vp.isRunning {
             var parts: [String] = []
             if vp.verified > 0 { parts.append("\(vp.verified) OK") }
-            if vp.missing > 0 { parts.append("\(vp.missing) manquantes (re-upload programmé)") }
-            if vp.mismatch > 0 { parts.append("\(vp.mismatch) hash différents") }
-            if vp.unsupported > 0 { parts.append("\(vp.unsupported) non vérifiables") }
-            message = "Vérification : " + parts.joined(separator: " · ")
+            if vp.missing > 0 { parts.append(String(localized: "\(vp.missing) manquantes (re-upload programmé)")) }
+            if vp.mismatch > 0 { parts.append(String(localized: "\(vp.mismatch) hash différents")) }
+            if vp.unsupported > 0 { parts.append(String(localized: "\(vp.unsupported) non vérifiables")) }
+            message = String(localized: "Vérification : ") + parts.joined(separator: " · ")
             await reloadStats()
         }
     }

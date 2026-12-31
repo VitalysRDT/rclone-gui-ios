@@ -79,6 +79,12 @@
     },
     "Achat à vie · accès permanent" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lifetime purchase · permanent access"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -89,6 +95,12 @@
     },
     "Achat à vie actif" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lifetime purchase active"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -99,6 +111,12 @@
     },
     "Achat à vie activé" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lifetime purchase activated"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -109,6 +127,12 @@
     },
     "Accès permanent · aucun renouvellement" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permanent access · no renewal"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -119,6 +143,12 @@
     },
     "Ton abonnement Apple restera actif" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your Apple subscription will stay active"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -129,6 +159,12 @@
     },
     "Continuer vers l'achat à vie" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue to lifetime purchase"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -139,6 +175,12 @@
     },
     "Gérer l'abonnement Apple" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manage Apple subscription"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -149,6 +191,12 @@
     },
     "L'achat à vie ne résilie pas ton abonnement mensuel ou annuel. Apple continuera à le renouveler tant que tu ne l'auras pas annulé séparément." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The lifetime purchase does not cancel your monthly or yearly subscription. Apple will keep renewing it until you cancel it separately."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -159,6 +207,12 @@
     },
     "Ton accès permanent est actif. Ton abonnement Apple existant n'est pas annulé automatiquement : annule-le séparément pour éviter son prochain renouvellement." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your permanent access is active. Your existing Apple subscription isn't cancelled automatically: cancel it separately to avoid the next renewal."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -169,6 +223,12 @@
     },
     "Achat en attente d'approbation. L'accès sera activé automatiquement." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase awaiting approval. Access will be activated automatically."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -179,6 +239,12 @@
     },
     "Aucun abonnement ou achat à vie actif trouvé sur ce compte Apple." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No active subscription or lifetime purchase found for this Apple account."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -189,6 +255,12 @@
     },
     "Impossible de charger les offres. Vérifiez votre connexion puis réessayez." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to load the plans. Check your connection and try again."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -199,6 +271,12 @@
     },
     "L'achat n'a pas pu être validé par Apple. Réessayez." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple couldn't validate the purchase. Try again."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -209,6 +287,12 @@
     },
     "Résultat d'achat inconnu." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown purchase result."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -219,6 +303,12 @@
     },
     "Échec de l'achat : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase failed: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -229,6 +319,12 @@
     },
     "Restauration impossible : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to restore: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -239,6 +335,12 @@
     },
     " · %lld ignorées" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · %lld skipped"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -246,10 +348,15 @@
           }
         }
       }
-
     },
     " · %lld restantes" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · %lld remaining"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -257,7 +364,6 @@
           }
         }
       }
-
     },
     " et %lld autre%@" : {
       "localizations" : {
@@ -837,10 +943,10 @@
     },
     "« %@ » n'appartient pas à la liste %@." : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“%@”不在%@列表中。"
+            "value" : "“%@” is not in the %@ word list."
           }
         },
         "fr" : {
@@ -848,11 +954,23 @@
             "state" : "new",
             "value" : "« %1$@ » n'appartient pas à la liste %2$@."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@”不在%@列表中。"
+          }
         }
       }
     },
     "« %@ » n'est pas un fichier .rclonebackup." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is not a .rclonebackup file."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1522,6 +1640,12 @@
             "value" : "#%lld"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "#%lld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -1550,15 +1674,21 @@
     },
     "%@\n\n%@" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@\n\n%2$@"
+            "value" : "%@\n\n%@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "%1$@\n\n%2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "%1$@\n\n%2$@"
           }
         }
@@ -1994,15 +2124,21 @@
     },
     "%@ • %@" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ • %2$@"
+            "value" : "%@ • %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "%1$@ • %2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "%1$@ • %2$@"
           }
         }
@@ -2010,16 +2146,22 @@
     },
     "%@ • %lld remote%@" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ • %2$lld 个远程存储"
+            "value" : "%@ • %lld remote%@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$@ • %2$lld remote%3$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ • %2$lld 个远程存储"
           }
         }
       }
@@ -2397,15 +2539,21 @@
     },
     "%@:%@" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@:%2$@"
+            "value" : "%@:%@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
+            "value" : "%1$@:%2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "%1$@:%2$@"
           }
         }
@@ -2879,6 +3027,12 @@
             "value" : "%1$lld / %2$lld"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -3077,16 +3231,22 @@
     },
     "%lld / %lld photos uploadées" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已上传 %1$lld / %2$lld 张照片"
+            "value" : "%lld / %lld photos uploaded"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld / %2$lld photos uploadées"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已上传 %1$lld / %2$lld 张照片"
           }
         }
       }
@@ -5670,6 +5830,12 @@
     },
     "%lld photo(s) ignorée(s) : supprimées/déplacées dans Photos, accès partiel, ou originaux illisibles. « Réessayer les ignorées » les recycle — utile après avoir re-accordé « Toutes les photos »." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld photo(s) skipped: deleted/moved in Photos, partial access, or unreadable originals. “Retry skipped” queues them again — useful after granting access to “All Photos”."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5677,10 +5843,15 @@
           }
         }
       }
-
     },
     "%lld remote(s) dans ta configuration." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld remote(s) in your configuration."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5693,10 +5864,10 @@
     },
     "%lld remote%@" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld 个远程存储"
+            "value" : "%lld remote%@"
           }
         },
         "fr" : {
@@ -5704,21 +5875,33 @@
             "state" : "new",
             "value" : "%1$lld remote%2$@"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld 个远程存储"
+          }
         }
       }
     },
     "%lld remote%@ • créé le %@ sur %@" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld 个远程存储 • 于 %3$@ 在 %4$@ 上创建"
+            "value" : "%lld remote%@ • created on %@ on %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld remote%2$@ • créé le %3$@ sur %4$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld 个远程存储 • 于 %3$@ 在 %4$@ 上创建"
           }
         }
       }
@@ -6433,16 +6616,22 @@
       "comment" : "A label showing the number of files completed and the total number of files for a transfer. The first argument is the number of files completed. The second argument is the total number of files.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld/%2$lld 个文件"
+            "value" : "%lld/%lld files"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "%1$lld/%2$lld fichiers"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld/%2$lld 个文件"
           }
         }
       }
@@ -6531,6 +6720,12 @@
     },
     "•" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6538,7 +6733,6 @@
           }
         }
       }
-
     },
     "• %@" : {
       "localizations" : {
@@ -13517,6 +13711,12 @@
     },
     "Algorithme de dérivation de clé non supporté : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unsupported key derivation algorithm: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13524,7 +13724,6 @@
           }
         }
       }
-
     },
     "Alias d'un remote existant (raccourci)" : {
       "localizations" : {
@@ -14352,6 +14551,12 @@
     },
     "Aperçu indisponible (pont hors ligne)." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview unavailable (bridge offline)."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14685,6 +14890,12 @@
     },
     "App Store — abonnement & codes promo (StoreKit)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store — subscription & promo codes (StoreKit)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14692,7 +14903,6 @@
           }
         }
       }
-
     },
     "App-specific password Apple" : {
       "extractionState" : "stale",
@@ -14939,6 +15149,12 @@
     },
     "As-tu noté les 6 mots ?" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you write down the 6 words?"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14946,7 +15162,6 @@
           }
         }
       }
-
     },
     "Astuce : pour Azure, tu peux aussi remplir « account » + « key » directement dans le formulaire normal." : {
       "localizations" : {
@@ -15765,6 +15980,12 @@
     },
     "Aucun appel réseau observé pour l'instant." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No network calls observed yet."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15772,10 +15993,15 @@
           }
         }
       }
-
     },
     "Aucun appel vers un serveur maison. L'app ne parle qu'à vos remotes, à Apple et à elle-même." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No calls to a server of ours. The app only talks to your remotes, Apple and itself."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17057,6 +17283,12 @@
     },
     "Aucun remote configuré pour l'instant." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No remote configured yet."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17064,7 +17296,6 @@
           }
         }
       }
-
     },
     "Aucun remote configuré." : {
       "localizations" : {
@@ -17084,6 +17315,12 @@
     },
     "Aucun remote configuré. Ajoute d'abord un remote dans Réglages → Configuration." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No remote configured. Add one first in Settings → Configuration."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17091,7 +17328,6 @@
           }
         }
       }
-
     },
     "Aucun remote disponible. Crée d'abord un stockage simple (Drive, S3, SFTP…), puis reviens." : {
       "comment" : "A message displayed when the user has no remotes.",
@@ -17137,6 +17373,12 @@
     },
     "Aucun SDK d'analytics, de crash-reporting ou de publicité" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No analytics, crash reporting or advertising SDK"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17144,7 +17386,6 @@
           }
         }
       }
-
     },
     "Aucun serveur" : {
       "localizations" : {
@@ -17164,6 +17405,12 @@
     },
     "Aucun serveur dorsal : essai, abonnement et config restent sur l'appareil / iCloud / Apple" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No backend server: trial, subscription and config stay on the device / iCloud / Apple"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17656,6 +17903,12 @@
     },
     "Aucun vault connu sur cet appareil." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No known vaults on this device."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17663,20 +17916,25 @@
           }
         }
       }
-
     },
     "Aucun vault trouvé dans %@:%@/" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 %1$@:%2$@/ 中未找到保险库"
+            "value" : "No vault found in %@:%@/"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "Aucun vault trouvé dans %1$@:%2$@/"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 %1$@:%2$@/ 中未找到保险库"
           }
         }
       }
@@ -17760,6 +18018,12 @@
     },
     "Aucune configuration à envoyer. Importe un rclone.conf d'abord." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No configuration to send. Import an rclone.conf first."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17854,6 +18118,12 @@
     },
     "Aucune configuration rclone à sauvegarder." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No rclone configuration to back up."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17861,7 +18131,6 @@
           }
         }
       }
-
     },
     "Aucune configuration rclone importée" : {
       "localizations" : {
@@ -18112,6 +18381,12 @@
     },
     "Aucune écriture — tu restes sur l'écran d'aperçu." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing is written — you stay on the preview screen."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18124,6 +18399,12 @@
     },
     "Aucune notification push distante (pas d'APNs, pas de device token)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No remote push notifications (no APNs, no device token)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18131,7 +18412,6 @@
           }
         }
       }
-
     },
     "Aucune procédure documentée. Voir la doc rclone du backend." : {
       "localizations" : {
@@ -18561,6 +18841,12 @@
     },
     "Authentification biométrique requise pour préparer le Handoff." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biometric authentication is required to prepare the Handoff."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18568,10 +18854,15 @@
           }
         }
       }
-
     },
     "Authentification biométrique requise." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biometric authentication required."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -18579,7 +18870,6 @@
           }
         }
       }
-
     },
     "Authentification refusée ou biométrie indisponible." : {
       "localizations" : {
@@ -19875,6 +20165,12 @@
             "value" : "Schaltet das Video in Picture-in-Picture (schwebendes Fenster) um, wenn du die App während der Wiedergabe verlässt."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Switch video to Picture in Picture (floating window) when you leave the app during playback."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -20534,6 +20830,12 @@
     },
     "Build reproductible : le binaire natif rclone est vérifiable par un tiers" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproducible build: the native rclone binary can be verified by a third party"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -20541,7 +20843,6 @@
           }
         }
       }
-
     },
     "C’est prêt" : {
       "localizations" : {
@@ -21601,6 +21902,12 @@
     },
     "Ce fichier ne contient pas de payload Handoff (HND1:) valide." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This file doesn't contain a valid Handoff payload (HND1:)."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21613,6 +21920,12 @@
     },
     "Ce que l'app émet côté URLSession (échanges de token OAuth, pont local). Le trafic natif de rclone n'y figure pas — voir « Vos remotes »." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What the app sends through URLSession (OAuth token exchanges, local bridge). Native rclone traffic isn't listed here — see “Your remotes”."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21620,10 +21933,15 @@
           }
         }
       }
-
     },
     "Ce que l'app est conçue pour contacter" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What the app is designed to contact"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21631,7 +21949,6 @@
           }
         }
       }
-
     },
     "Ce qui arrive dans Rclone GUI. Tout reste privacy-first, open source et sans serveur." : {
       "localizations" : {
@@ -21805,6 +22122,12 @@
     },
     "Ces vaults ont été créés ou restaurés sur cet appareil. Pour en trouver d'autres sur tes remotes, utilise « Restaurer » → « Scanner un remote »." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These vaults were created or restored on this device. To find others on your remotes, use “Restore” → “Scan a remote”."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21812,10 +22135,15 @@
           }
         }
       }
-
     },
     "Cette action est irréversible." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This action can't be undone."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -21823,7 +22151,6 @@
           }
         }
       }
-
     },
     "Cette action est irréversible. Tu pourras ré-importer ton rclone.conf après." : {
       "localizations" : {
@@ -22407,6 +22734,12 @@
     },
     "Chaque Handoff génère une passphrase fraîche. Si tu refais un Handoff plus tard, ce sera 6 nouveaux mots — la passphrase précédente ne ressert plus." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each Handoff generates a fresh passphrase. If you do another Handoff later, you'll get 6 new words — the previous passphrase is never reused."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -22414,7 +22747,6 @@
           }
         }
       }
-
     },
     "Chaque remote = un emplacement natif" : {
       "extractionState" : "manual",
@@ -23708,6 +24040,12 @@
     },
     "chiffré client" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "encrypted on device"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23715,10 +24053,15 @@
           }
         }
       }
-
     },
     "Chiffre et uploade ta config dans un remote" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encrypts your config and uploads it to a remote"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23726,7 +24069,6 @@
           }
         }
       }
-
     },
     "Chiffré localement (Secure Enclave + biométrie)" : {
       "localizations" : {
@@ -24065,6 +24407,12 @@
     },
     "Chiffrement non supporté : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unsupported encryption: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24072,7 +24420,6 @@
           }
         }
       }
-
     },
     "Chiffrement transparent au-dessus d'un autre remote" : {
       "localizations" : {
@@ -24704,6 +25051,12 @@
     },
     "Choisis d'abord comment l'autre appareil t'a fait passer le payload chiffré. La passphrase reste à taper à part." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "First choose how the other device sent you the encrypted payload. The passphrase is still typed separately."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26029,6 +26382,12 @@
     },
     "Colle ici le payload commençant par HND1:" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste the payload starting with HND1: here"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26036,7 +26395,6 @@
           }
         }
       }
-
     },
     "Colle juste le raw token « sl.X… » — le wizard le formate en JSON automatiquement." : {
       "localizations" : {
@@ -26286,6 +26644,12 @@
     },
     "Colle le payload complet (commence toujours par « HND1: »). Si tu as entouré d'autre texte, on extrait le payload automatiquement." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste the full payload (it always starts with “HND1:”). If there's other text around it, the payload is extracted automatically."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -26293,7 +26657,6 @@
           }
         }
       }
-
     },
     "Colle un payload HND1:" : {
       "comment" : "Text displayed in a button that allows the user to paste a Handoff payload directly from the clipboard.",
@@ -27270,6 +27633,12 @@
     },
     "Compression impossible (code %d)." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compression failed (code %d)."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -27277,7 +27646,6 @@
           }
         }
       }
-
     },
     "Conditions d'utilisation" : {
       "localizations" : {
@@ -27445,6 +27813,12 @@
     },
     "Configuration annulée — la question rclone est restée sans réponse." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setup cancelled — the rclone question was left unanswered."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -27452,7 +27826,6 @@
           }
         }
       }
-
     },
     "Configuration avancée" : {
       "localizations" : {
@@ -27905,6 +28278,12 @@
     },
     "Conflit avec ta config locale" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conflict with your local config"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -27912,7 +28291,6 @@
           }
         }
       }
-
     },
     "Conflits (%lld)" : {
       "comment" : "A group of rows showing a list of conflicting remotes and their merge resolution.",
@@ -29411,6 +29789,12 @@
     },
     "Continue" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -29418,7 +29802,6 @@
           }
         }
       }
-
     },
     "Continuer" : {
       "localizations" : {
@@ -29442,6 +29825,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Setzt die Audiowiedergabe fort, wenn die App in den Hintergrund wechselt oder der Bildschirm gesperrt wird. Ist die Option deaktiviert, wird die Wiedergabe pausiert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep playing audio when the app goes to the background or the screen locks. When off, playback pauses."
           }
         },
         "es" : {
@@ -32841,6 +33230,12 @@
     },
     "Critères" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Requirements"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -32848,7 +33243,6 @@
           }
         }
       }
-
     },
     "crypt" : {
       "localizations" : {
@@ -34061,6 +34455,12 @@
     },
     "Déchiffrer" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decrypt"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -34231,6 +34631,12 @@
     },
     "Décompression impossible (code %d)." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decompression failed (code %d)."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -34238,7 +34644,6 @@
           }
         }
       }
-
     },
     "Découpe les gros fichiers en morceaux" : {
       "localizations" : {
@@ -35053,6 +35458,12 @@
     },
     "Depuis un QR, AirDrop ou un fichier" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From a QR code, AirDrop or a file"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -35065,6 +35476,12 @@
     },
     "Depuis un remote que tu possèdes" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "From a remote you own"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -35072,7 +35489,6 @@
           }
         }
       }
-
     },
     "Dernières ouvertures" : {
       "extractionState" : "manual",
@@ -36104,6 +36520,12 @@
     },
     "Dimensions" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dimensions"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -38501,6 +38923,12 @@
     },
     "Écriture impossible : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to write: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -38508,7 +38936,6 @@
           }
         }
       }
-
     },
     "Efface l'ancre d'essai (Keychain + iCloud) pour rejouer les 7 jours. Absent du build App Store." : {
       "extractionState" : "manual",
@@ -39327,6 +39754,12 @@
     },
     "Email Apple ID" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple ID email"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -39769,6 +40202,12 @@
     },
     "En cours : " : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In progress: "
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -40208,6 +40647,12 @@
     },
     "Enregistrer dans Fichiers" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save to Files"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -40215,7 +40660,6 @@
           }
         }
       }
-
     },
     "Enregistrer la configuration" : {
       "localizations" : {
@@ -42551,6 +42995,12 @@
             "value" : "Übertragungsprotokolle exportieren"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export transfer logs"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -42656,6 +43106,12 @@
     },
     "Exposition" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exposure"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42826,6 +43282,12 @@
     },
     "Face ID / Touch ID est demandé pour confirmer l'opération." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID / Touch ID is required to confirm this action."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42833,10 +43295,15 @@
           }
         }
       }
-
     },
     "Face ID / Touch ID est demandé pour confirmer l'opération. Ta configuration actuelle sera écrasée." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID / Touch ID is required to confirm this action. Your current configuration will be overwritten."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42844,7 +43311,6 @@
           }
         }
       }
-
     },
     "Face ID est requis pour lire votre rclone.conf chiffré." : {
       "localizations" : {
@@ -42930,6 +43396,12 @@
     },
     "FaceID puis application…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID, then applying…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42937,10 +43409,15 @@
           }
         }
       }
-
     },
     "FaceID puis scellement…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID, then sealing…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -42948,10 +43425,15 @@
           }
         }
       }
-
     },
     "Fais scanner ce QR par l'autre appareil, puis tape les 6 mots ci-dessous." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan this QR code with the other device, then type the 6 words below."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -43209,6 +43691,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Schließen (der Download läuft im Hintergrund weiter)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close (the download continues in the background)"
           }
         },
         "es" : {
@@ -43649,6 +44137,12 @@
     },
     "Fichier Ghost Vault invalide : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid Ghost Vault file: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -43656,7 +44150,6 @@
           }
         }
       }
-
     },
     "fichier local" : {
       "localizations" : {
@@ -44227,6 +44720,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Warteschlange"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Queue"
           }
         },
         "es" : {
@@ -44994,6 +45493,12 @@
     },
     "Focale" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focal length"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -45581,6 +46086,12 @@
     },
     "Fournisseurs cloud (vos comptes)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud providers (your accounts)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -45675,6 +46186,12 @@
     },
     "Fusionner" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -45682,7 +46199,6 @@
           }
         }
       }
-
     },
     "Galerie : politique de génération et cache" : {
       "localizations" : {
@@ -45762,6 +46278,12 @@
     },
     "Garanties" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guarantees"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -45769,7 +46291,6 @@
           }
         }
       }
-
     },
     "Garde tes photos en sûreté" : {
       "localizations" : {
@@ -46013,6 +46534,12 @@
     },
     "Génération du QR impossible" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to generate the QR code"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -46020,7 +46547,6 @@
           }
         }
       }
-
     },
     "Génère / copie ta clé API." : {
       "extractionState" : "manual",
@@ -46483,6 +47009,12 @@
             "value" : "GitHub"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -46925,6 +47457,12 @@
     },
     "Handoff P2P : payload chiffré en HND1:" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P2P Handoff: encrypted HND1: payload"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -47816,6 +48354,12 @@
     },
     "ignorées" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "skipped"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -47823,10 +48367,15 @@
           }
         }
       }
-
     },
     "Ignorées" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -47834,7 +48383,6 @@
           }
         }
       }
-
     },
     "Ignorer" : {
       "comment" : "A button that dismisses the crash report.",
@@ -47844,6 +48392,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ignorieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ignore"
           }
         },
         "es" : {
@@ -47962,6 +48516,12 @@
             "value" : "Bild nicht lesbar"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unreadable image"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -47990,6 +48550,12 @@
     },
     "Image trop volumineuse pour l'aperçu." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image too large to preview."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48659,6 +49225,12 @@
     },
     "Importer une config chiffrée" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import an encrypted config"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48835,6 +49407,12 @@
     },
     "Impossible d'ouvrir ce fichier" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to open this file"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48863,6 +49441,12 @@
     },
     "Impossible de déchiffrer : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to decrypt: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48870,10 +49454,15 @@
           }
         }
       }
-
     },
     "Impossible de déchiffrer ce vault. La passphrase est probablement incorrecte." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to decrypt this vault. The passphrase is probably incorrect."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48881,7 +49470,6 @@
           }
         }
       }
-
     },
     "Impossible de lire le fichier sélectionné." : {
       "localizations" : {
@@ -48967,6 +49555,12 @@
     },
     "Impossible de lire un aperçu de ce fichier." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to preview this file."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48979,6 +49573,12 @@
     },
     "Impossible de préparer le Handoff" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to prepare the Handoff"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -48986,7 +49586,6 @@
           }
         }
       }
-
     },
     "Inactif" : {
       "localizations" : {
@@ -49476,6 +50075,12 @@
     },
     "Informations image" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image information"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -49488,6 +50093,12 @@
     },
     "Informations média" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Media information"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -49500,6 +50111,12 @@
     },
     "Informations PDF" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF information"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50077,6 +50694,12 @@
     },
     "J'ai les 6 mots — continuer" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I have the 6 words — continue"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50089,6 +50712,12 @@
     },
     "J'ai mémorisé ou noté les 6 mots" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I've memorized or written down the 6 words"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50096,7 +50725,6 @@
           }
         }
       }
-
     },
     "J'ai un code" : {
       "localizations" : {
@@ -50340,6 +50968,12 @@
     },
     "Journal live" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live log"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50647,6 +51281,12 @@
             "value" : "Die App wurde in der letzten Sitzung unerwartet beendet. Sende den Bericht an den Entwickler, um zu helfen, das Problem zu beheben."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app quit unexpectedly during the last session. Send the report to the developer to help fix the problem."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -50716,6 +51356,12 @@
     },
     "L'autre personne a lu ces mots sur son écran. Tape-les tels quels, dans l'ordre, sans accent." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The other person has read these words on their screen. Type them exactly as given, in order, without accents."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50723,10 +51369,15 @@
           }
         }
       }
-
     },
     "L'envoi via AirDrop / fichier partage aussi le payload chiffré. La passphrase reste toujours à transmettre séparément." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sending via AirDrop / file also shares the encrypted payload. The passphrase must still be shared separately."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50739,6 +51390,12 @@
     },
     "L'opération demande Face ID / Touch ID avant de chiffrer et d'exposer la passphrase." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID / Touch ID is required before encrypting and showing the passphrase."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -50746,7 +51403,6 @@
           }
         }
       }
-
     },
     "L’option « %@ » n’est pas valide." : {
       "localizations" : {
@@ -51166,6 +51822,12 @@
             "value" : "Beim Streaming dieser Datei treten Probleme auf."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Streaming playback is struggling with this file."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -51198,6 +51860,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Die lokale Wiedergabe startet ruckelfrei, sobald sie bereit ist. Bei einer großen 4K-Datei kann das ein paar Minuten dauern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smooth local playback starts as soon as it's ready. A large 4K file can take a few minutes."
           }
         },
         "es" : {
@@ -51428,6 +52096,12 @@
     },
     "La passphrase doit comporter entre 3 et 8 mots (reçu : %lld)." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The passphrase must have between 3 and 8 words (received: %lld)."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -51435,10 +52109,15 @@
           }
         }
       }
-
     },
     "La passphrase doit faire au moins %lld caractères." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The passphrase must be at least %lld characters long."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -51446,10 +52125,15 @@
           }
         }
       }
-
     },
     "La passphrase n'est jamais incluse dans le payload envoyé. Sans les 6 mots, l'autre appareil ne pourra rien déchiffrer." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The passphrase is never included in the payload. Without the 6 words, the other device can't decrypt anything."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -51462,6 +52146,12 @@
     },
     "La passphrase sert à chiffrer le vault. Elle ne quitte jamais l'appareil et ne peut pas être récupérée — choisis-la longue (phrase + chiffres) et conserve-la dans un endroit sûr (gestionnaire de mots de passe)." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The passphrase encrypts the vault. It never leaves the device and can't be recovered — choose a long one (a phrase plus numbers) and keep it somewhere safe, such as a password manager."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -51469,7 +52159,6 @@
           }
         }
       }
-
     },
     "La photothèque ne contient aucun album exploitable." : {
       "localizations" : {
@@ -51843,6 +52532,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Starte eine Sicherung der Fotomediathek über PhotoSync. Ideal für eine Automatisierung (z. B. jeden Abend, am Strom angeschlossen)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starts a photo library backup with PhotoSync. Ideal for an automation (e.g. every evening while charging)."
           }
         },
         "es" : {
@@ -52336,6 +53031,12 @@
             "value" : "Der Ordner wird in %@ erstellt."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The folder will be created in %@."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -52769,6 +53470,12 @@
     },
     "Le Glass Engine observe passivement les appels réseau de l'app et les range par catégorie. Tout ce qui n'est ni votre remote, ni Apple, ni l'appareil compte comme « appel maison »." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glass Engine passively observes the app's network calls and sorts them by category. Anything that isn't your remote, Apple or the device counts as “phoning home”."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -52776,7 +53483,6 @@
           }
         }
       }
-
     },
     "Le graphique apparaîtra dès que le débit sera mesuré." : {
       "localizations" : {
@@ -53143,6 +53849,12 @@
     },
     "Le payload envoyé est chiffré : l'autre appareil aura besoin des 6 mots ci-dessus. On te demande de les confirmer au premier envoi." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The payload is encrypted: the other device needs the 6 words above. You'll be asked to confirm them the first time you send it."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -53565,6 +54277,12 @@
     },
     "Le remote « %@ » n’existe plus." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The remote “%@” no longer exists."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -53572,7 +54290,6 @@
           }
         }
       }
-
     },
     "Le remote « %@ » sera retiré de rclone.conf. Tes fichiers distants ne sont pas supprimés." : {
       "localizations" : {
@@ -54178,10 +54895,10 @@
     },
     "Le vault « %@ » (%lld remote%@) remplacera la configuration actuelle. Cette action est irréversible — pense à faire un nouveau vault d'abord si tu veux garder l'ancienne." : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保险库“%1$@”（%2$lld 个远程存储）将替换当前配置。此操作无法撤销；如需保留旧配置，请先创建新的保险库备份。"
+            "value" : "The vault “%@” (%lld remote%@) will replace the current configuration. This can't be undone — create a new vault first if you want to keep the old one."
           }
         },
         "fr" : {
@@ -54189,11 +54906,23 @@
             "state" : "new",
             "value" : "Le vault « %1$@ » (%2$lld remote%3$@) remplacera la configuration actuelle. Cette action est irréversible — pense à faire un nouveau vault d'abord si tu veux garder l'ancienne."
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保险库“%1$@”（%2$lld 个远程存储）将替换当前配置。此操作无法撤销；如需保留旧配置，请先创建新的保险库备份。"
+          }
         }
       }
     },
     "Le vault a été altéré ou la passphrase est incorrecte." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The vault has been tampered with or the passphrase is incorrect."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -54201,7 +54930,6 @@
           }
         }
       }
-
     },
     "Le wizard supporte aussi SAS et Service Principal — voir docs rclone." : {
       "localizations" : {
@@ -54403,6 +55131,12 @@
     },
     "Lecture de la config rclone…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading the rclone config…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -54410,10 +55144,15 @@
           }
         }
       }
-
     },
     "Lecture du fichier impossible : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to read the file: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -54879,6 +55618,12 @@
     },
     "Les 6 mots de la passphrase ne sont jamais intégrés au QR ou au fichier. Tu les lis sur l'écran de l'envoyeur et tu les tapes à la main sur l'appareil receveur." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The 6 passphrase words are never included in the QR code or file. You read them on the sender's screen and type them by hand on the receiving device."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -54886,7 +55631,6 @@
           }
         }
       }
-
     },
     "Les chemins les plus courts" : {
       "extractionState" : "manual",
@@ -55799,6 +56543,12 @@
     },
     "Les remotes manquants sont ajoutés. En cas de collision (même nom), on garde la version locale pour préserver tes tokens OAuth." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Missing remotes are added. If names collide, the local version is kept to preserve your OAuth tokens."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -55806,7 +56556,6 @@
           }
         }
       }
-
     },
     "Les tokens et mots de passe existants restent masqués. Laisse un champ sensible vide pour le conserver, ou saisis une nouvelle valeur pour le remplacer." : {
       "localizations" : {
@@ -55924,6 +56673,12 @@
     },
     "librclone ne contacte QUE les remotes que vous avez configurés ci-dessus. Son trafic sort hors d'iOS et n'est pas interceptable dans l'app — nous le déclarons ici plutôt que de le simuler." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "librclone ONLY contacts the remotes you configured above. Its traffic leaves outside iOS networking and can't be intercepted in the app — we state that here rather than simulate it."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -55931,7 +56686,6 @@
           }
         }
       }
-
     },
     "Lien ou capsule" : {
       "localizations" : {
@@ -56390,6 +57144,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Separates Limit, das gilt, wenn das Gerät über Mobilfunk verbunden ist. 0 MB/s = unbegrenzt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separate limit applied when the device is on cellular. 0 MB/s = no limit."
           }
         },
         "es" : {
@@ -57317,6 +58077,12 @@
     },
     "Livré" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shipped"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -57413,16 +58179,22 @@
       "comment" : "A description of a merge conflict between a local and an incoming remote.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本地（%1$@）↔ 传入（%2$@）— 保留本地版本"
+            "value" : "Local (%@) ↔ Incoming (%@) — keeping local"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "Local (%1$@) ↔ Entrant (%2$@) — on garde le local"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地（%1$@）↔ 传入（%2$@）— 保留本地版本"
           }
         }
       }
@@ -57852,6 +58624,12 @@
     "MD5" : {
       "localizations" : {
         "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MD5"
+          }
+        },
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "MD5"
@@ -58414,6 +59192,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pausiere alle laufenden Übertragungen (nützlich, um Daten oder Batterie zu sparen)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauses all active transfers (useful for saving data or battery)."
           }
         },
         "es" : {
@@ -59092,6 +59876,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Übertragungen pausieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause transfers"
           }
         },
         "es" : {
@@ -60034,6 +60824,12 @@
     },
     "Modifier %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -60041,7 +60837,6 @@
           }
         }
       }
-
     },
     "Modifier l'accès aux Photos" : {
       "localizations" : {
@@ -60143,6 +60938,12 @@
     },
     "Modifier ou réautoriser %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit or re-authorize %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -60150,7 +60951,6 @@
           }
         }
       }
-
     },
     "Mon Compte → onglet « Customer settings »." : {
       "localizations" : {
@@ -60389,6 +61189,12 @@
     },
     "Mot %lld" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Word %lld"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -60565,6 +61371,12 @@
     },
     "Mot de passe Apple ID (habituel)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple ID password (your regular one)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -61455,6 +62267,12 @@
             "value" : "Maximale Anzahl gleichzeitig aktiver Downloads/Uploads. Weitere warten in der Warteschlange und starten automatisch, sobald ein Slot frei wird."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximum number of downloads/uploads active at once. The rest wait in the queue and start automatically as soon as a slot frees up."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -62086,6 +62904,12 @@
     },
     "OAuth — connexion à vos comptes : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OAuth — sign-in to your accounts: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -62093,7 +62917,6 @@
           }
         }
       }
-
     },
     "OAuth token Put.io" : {
       "localizations" : {
@@ -62179,6 +63002,12 @@
     },
     "Objectif" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lens"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -62273,6 +63102,12 @@
     },
     "On chiffre TOUJOURS côté client, même si le remote est déjà un `crypt` rclone." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encryption ALWAYS happens on your device, even if the remote is already an rclone `crypt`."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -62280,10 +63115,15 @@
           }
         }
       }
-
     },
     "On va chiffrer ta config actuelle et te donner une passphrase de 6 mots à taper sur l'autre appareil." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your current config will be encrypted, and you'll get a 6-word passphrase to type on the other device."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -62291,7 +63131,6 @@
           }
         }
       }
-
     },
     "Onglet « Access keys » → copie account name + key1." : {
       "localizations" : {
@@ -63265,6 +64104,12 @@
     },
     "Ou colle directement" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Or paste directly"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63525,6 +64370,12 @@
     },
     "Ouverture" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperture"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -63541,6 +64392,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Öffnen von %@ …"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opening %@…"
           }
         },
         "es" : {
@@ -65965,6 +66822,12 @@
     },
     "Pages" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -66225,6 +67088,12 @@
     },
     "Par défaut : %@/. Tu peux créer un sous-dossier si tu ranges tes backups." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default: %@/. You can create a subfolder to organize your backups."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -66232,7 +67101,6 @@
           }
         }
       }
-
     },
     "Par défaut, les gros uploads attendent Wi-Fi + charge. iOS décide quand les tâches arrière-plan peuvent reprendre." : {
       "localizations" : {
@@ -66582,6 +67450,12 @@
             "value" : "Teilen nicht möglich"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to share"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -66799,6 +67673,12 @@
             "value" : "Protokolldatei teilen"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share the log file"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -66843,6 +67723,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Teilen oder sichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share or save"
           }
         },
         "es" : {
@@ -67032,6 +67918,12 @@
     },
     "Partager via AirDrop" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share via AirDrop"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67039,7 +67931,6 @@
           }
         }
       }
-
     },
     "Partages chiffrés par lien, AirDrop ou QR" : {
       "localizations" : {
@@ -67050,7 +67941,6 @@
           }
         }
       }
-
     },
     "Partages créés" : {
       "localizations" : {
@@ -67066,6 +67956,12 @@
     },
     "Pas de backend, pas de compte, pas de cloud. Le blob voyage directement d'un appareil à l'autre via QR (visuel), AirDrop (Bluetooth/Wi-Fi local) ou fichier." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No backend, no account, no cloud. The encrypted data travels directly between devices via QR code (visual), AirDrop (local Bluetooth/Wi-Fi) or a file."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67155,6 +68051,12 @@
     },
     "Pas encore, voir les mots" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not yet, show the words"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67199,6 +68101,12 @@
     },
     "Passphrase (min. %lld caractères)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passphrase (min. %lld characters)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67206,7 +68114,6 @@
           }
         }
       }
-
     },
     "Passphrase à usage unique" : {
       "localizations" : {
@@ -67581,6 +68488,12 @@
     },
     "Payload Ghost Vault corrompu : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corrupted Ghost Vault payload: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67588,10 +68501,15 @@
           }
         }
       }
-
     },
     "Payload Handoff corrompu : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Corrupted Handoff payload: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -67599,10 +68517,15 @@
           }
         }
       }
-
     },
     "Payload Handoff invalide : %@." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid Handoff payload: %@."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -68753,6 +69676,12 @@
             "value" : "Picture-in-Picture"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Picture in Picture"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -68909,6 +69838,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Titel %1$lld von %2$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Track %lld of %lld"
           }
         },
         "es" : {
@@ -69431,6 +70366,12 @@
     },
     "Pont rclone local — téléchargements & streaming, restent sur l'appareil" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local rclone bridge — downloads & streaming, stays on the device"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -69438,10 +70379,15 @@
           }
         }
       }
-
     },
     "Pont rclone local (streaming/téléchargement)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local rclone bridge (streaming/downloads)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -69449,10 +70395,15 @@
           }
         }
       }
-
     },
     "Position" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -69471,6 +70422,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Position %lld in der Warteschlange"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position %lld in the queue"
           }
         },
         "es" : {
@@ -69583,6 +70540,12 @@
     },
     "Pour scanner un QR Handoff, autorise l'accès à la caméra dans Réglages → Rclone GUI → Caméra. Tu peux aussi coller le payload manuellement." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To scan a Handoff QR code, allow camera access in Settings → Rclone GUI → Camera. You can also paste the payload manually."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -69590,10 +70553,15 @@
           }
         }
       }
-
     },
     "Première page non rendue." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The first page could not be rendered."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70098,6 +71066,12 @@
     },
     "Préparer le Handoff" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prepare the Handoff"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70110,6 +71084,12 @@
     },
     "Préparer un Handoff" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prepare a Handoff"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70316,6 +71296,12 @@
             "value" : "Priorisieren"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prioritize"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -70344,6 +71330,12 @@
     },
     "Prise le" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taken on"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70761,6 +71753,12 @@
     },
     "QR code" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "QR code"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70768,10 +71766,15 @@
           }
         }
       }
-
     },
     "QR code Handoff" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Handoff QR code"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -70779,7 +71782,6 @@
           }
         }
       }
-
     },
     "Quand c'est activé, la configuration rclone (chiffrée), le cache de navigation, les miniatures, le coffre-fort et les fichiers téléchargés sont marqués « exclus de la sauvegarde » (NSURLIsExcludedFromBackupKey). Utile pour la confidentialité ou pour ne pas alourdir votre sauvegarde iCloud.\n\nVos identifiants restent dans le Trousseau (sauvegardé séparément). Après une restauration sur un nouvel appareil, il faudra réimporter votre configuration." : {
       "localizations" : {
@@ -72336,6 +73338,12 @@
             "value" : "rclone.rougetet.com"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "rclone.rougetet.com"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -73217,6 +74225,12 @@
     },
     "Réessayer les ignorées (%lld)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry skipped (%lld)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -73224,7 +74238,6 @@
           }
         }
       }
-
     },
     "Réglages" : {
       "localizations" : {
@@ -74350,6 +75363,12 @@
     },
     "Remplacer la configuration actuelle ?" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replace the current configuration?"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -74357,7 +75376,6 @@
           }
         }
       }
-
     },
     "Remplacer le fichier…" : {
       "localizations" : {
@@ -74443,6 +75461,12 @@
     },
     "Remplacer ma config" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replace my config"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -75358,6 +76382,12 @@
     },
     "Réponse rclone inattendue pendant la configuration." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unexpected rclone response during setup."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -75365,7 +76395,6 @@
           }
         }
       }
-
     },
     "Reprend tous les transferts mis en pause." : {
       "localizations" : {
@@ -75373,6 +76402,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Setzt alle pausierten Übertragungen fort."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resumes all paused transfers."
           }
         },
         "es" : {
@@ -75859,6 +76894,12 @@
             "value" : "Fortsetzen nicht möglich"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to resume"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -76320,6 +77361,12 @@
     },
     "Restauration en cours…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restoring…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -76327,7 +77374,6 @@
           }
         }
       }
-
     },
     "Restaurer" : {
       "localizations" : {
@@ -76736,6 +77782,12 @@
     },
     "Restaurer un vault" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore a vault"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -76743,7 +77795,6 @@
           }
         }
       }
-
     },
     "Résultats (%lld)" : {
       "localizations" : {
@@ -77630,6 +78681,12 @@
             "value" : "S3, R2, Drive, Dropbox, SFTP, B2…"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "S3, R2, Drive, Dropbox, SFTP, B2…"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -77694,6 +78751,12 @@
     },
     "Saisis la passphrase qui a servi à sceller ce vault. Elle n'est jamais transmise." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter the passphrase used to seal this vault. It is never transmitted."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -77701,10 +78764,15 @@
           }
         }
       }
-
     },
     "Saisis les 6 mots de la passphrase." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter the 6 passphrase words."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -77712,7 +78780,6 @@
           }
         }
       }
-
     },
     "Sans album sélectionné, toutes les photos visibles sont sauvegardées. Une notification locale signalera la fin de chaque cycle de sync si vous l'autorisez." : {
       "localizations" : {
@@ -78089,6 +79156,12 @@
     },
     "Sauvegarde chiffrée de ta config dans un de tes remotes, scellée par biométrie." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encrypted backup of your config in one of your remotes, sealed with biometrics."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78096,7 +79169,6 @@
           }
         }
       }
-
     },
     "Sauvegarde de %@:%@ vers %@:%@ lancée." : {
       "localizations" : {
@@ -78104,6 +79176,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Backup von %1$@:%2$@ nach %3$@:%4$@ gestartet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup of %@:%@ to %@:%@ started."
           }
         },
         "es" : {
@@ -78140,6 +79218,12 @@
     },
     "Sauvegarde de l'ancienne config :" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup of the previous config:"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78147,7 +79231,6 @@
           }
         }
       }
-
     },
     "Sauvegarde iCloud" : {
       "localizations" : {
@@ -78315,6 +79398,12 @@
             "value" : "Meine Fotos sichern"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back up my photos"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -78347,6 +79436,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ordner sichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back up a folder"
           }
         },
         "es" : {
@@ -78460,6 +79555,12 @@
     },
     "Scan en cours…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scanning…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78467,10 +79568,15 @@
           }
         }
       }
-
     },
     "Scanner ce dossier" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scan this folder"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78478,7 +79584,6 @@
           }
         }
       }
-
     },
     "Scanner un QR" : {
       "extractionState" : "manual",
@@ -78559,6 +79664,12 @@
     },
     "Scellement et upload en cours…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sealing and uploading…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78566,10 +79677,15 @@
           }
         }
       }
-
     },
     "Scellement…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sealing…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78577,10 +79693,15 @@
           }
         }
       }
-
     },
     "Sceller et uploader" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seal and upload"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -78588,7 +79709,6 @@
           }
         }
       }
-
     },
     "Sceller un Ghost Vault" : {
       "localizations" : {
@@ -79448,6 +80568,12 @@
     },
     "Sélectionne un fichier .rclonebackup" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a .rclonebackup file"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -79624,6 +80750,12 @@
     },
     "Sensibilité" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ISO"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -79631,7 +80763,6 @@
           }
         }
       }
-
     },
     "serveur" : {
       "comment" : "Label for the \"serveur\" metric in the Handoff landing view.",
@@ -79735,6 +80866,12 @@
     },
     "Service iCloud (Drive ou Photos)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud service (Drive or Photos)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -79917,6 +81054,12 @@
             "value" : "SHA-1"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SHA-1"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -79981,6 +81124,12 @@
     },
     "Si quelque chose ne va pas, le service client peut te restaurer." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If something goes wrong, support can help you restore it."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -80563,6 +81712,12 @@
     },
     "Source du payload" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payload source"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -81395,6 +82550,12 @@
     },
     "Stratégie" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Strategy"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -82778,6 +83939,12 @@
     },
     "Sur l'appareil (loopback)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On device (loopback)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -82785,7 +83952,6 @@
           }
         }
       }
-
     },
     "Sur le remote" : {
       "localizations" : {
@@ -83086,6 +84252,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Pausiert Übertragungen bei Mobilfunkdaten (und bei WLAN im Modus für reduzierte Daten). Sie werden im WLAN automatisch fortgesetzt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pauses transfers on cellular data (and on Wi-Fi in Low Data Mode). They resume automatically on Wi-Fi."
           }
         },
         "es" : {
@@ -83932,6 +85104,12 @@
             "value" : "Synchronisiere einen Ordner von einem Remote in einen anderen (rclone-Backup). Der Zielordner wird aktualisiert, um die Quelle widerzuspiegeln."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syncs a folder from one remote to another (rclone backup). The destination folder is updated to match the source."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -84206,6 +85384,12 @@
     },
     "Ta config est trop grosse pour tenir dans un seul QR." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your config is too large to fit in a single QR code."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -84213,7 +85397,6 @@
           }
         }
       }
-
     },
     "Taille" : {
       "extractionState" : "manual",
@@ -84294,6 +85477,12 @@
     },
     "Taille : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Size: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -84301,7 +85490,6 @@
           }
         }
       }
-
     },
     "Taille (durée vidéo)" : {
       "localizations" : {
@@ -84628,6 +85816,12 @@
     },
     "Tape pour afficher les 6 mots. Ils ne sont jamais inclus dans le QR ou le fichier — transmets-les à l'autre personne par un canal séparé." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to show the 6 words. They're never included in the QR code or file — share them with the other person through a separate channel."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -85080,6 +86274,12 @@
             "value" : "Wird für eine flüssige Wiedergabe heruntergeladen…"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading for smooth playback…"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -85372,6 +86572,12 @@
             "value" : "Zum Abspielen herunterladen"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download to play"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -85568,6 +86774,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Hochladen von %1$@ auf %2$@ gestartet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upload of %@ to %@ started."
           }
         },
         "es" : {
@@ -86737,6 +87949,12 @@
     },
     "Titre" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Title"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -87200,6 +88418,12 @@
     },
     "Ton rclone.conf actuel sera sauvegardé localement avant d'être écrasé." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your current rclone.conf will be backed up locally before being overwritten."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -87212,6 +88436,12 @@
     },
     "Ton rclone.conf est chiffré (ChaCha20-Poly1305) avec une clé dérivée d'une passphrase de 6 mots avant de quitter l'appareil. Personne ne peut le lire sans la passphrase." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your rclone.conf is encrypted (ChaCha20-Poly1305) with a key derived from a 6-word passphrase before it leaves the device. Nobody can read it without the passphrase."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -88685,6 +89915,12 @@
     },
     "Toutes les vues (Fichiers, Transferts…) ont été rafraîchies." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All views (Files, Transfers…) have been refreshed."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -88692,7 +89928,6 @@
           }
         }
       }
-
     },
     "Transfère une config chiffrée entre appareils via QR ou AirDrop" : {
       "localizations" : {
@@ -88712,6 +89947,12 @@
     },
     "Transfère une config chiffrée entre appareils via QR ou AirDrop. Sans serveur." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transfer an encrypted config between devices via QR code or AirDrop. No server."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -89669,6 +90910,12 @@
     },
     "Transparence & vie privée" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transparency & privacy"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -89681,6 +90928,12 @@
     },
     "Transports alternatifs" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other ways to send"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -89688,7 +90941,6 @@
           }
         }
       }
-
     },
     "Trier" : {
       "localizations" : {
@@ -89856,6 +91108,12 @@
     },
     "Trop de questions de configuration successives — abandon." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too many setup questions in a row — giving up."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -89863,7 +91121,6 @@
           }
         }
       }
-
     },
     "Tu peux maintenant parcourir tes remotes, transférer des fichiers et lire tes médias depuis Fichiers." : {
       "localizations" : {
@@ -90272,6 +91529,12 @@
     },
     "Un appel non attendu a été observé — voir le journal ci-dessous." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An unexpected call was observed — see the log below."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -90279,7 +91542,6 @@
           }
         }
       }
-
     },
     "Un avis sur l'App Store ?" : {
       "localizations" : {
@@ -90623,6 +91885,12 @@
     },
     "Une fois la passphrase révélée ici, l'autre appareil ne peut l'utiliser qu'une seule fois. Pour un nouveau transfert, lance un autre Handoff." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Once revealed here, the passphrase can only be used once by the other device. For another transfer, start a new Handoff."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -90969,6 +92237,12 @@
             "value" : "URL / iCloud"
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL / iCloud"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91110,6 +92384,12 @@
     },
     "Utilise AirDrop, le presse-papiers ou un fichier .rclonebackup à la place — le chiffrement reste identique." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use AirDrop, the clipboard or a .rclonebackup file instead — the encryption is identical."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91117,10 +92397,15 @@
           }
         }
       }
-
     },
     "Utilise la caméra de cet appareil" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use this device's camera"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91133,6 +92418,12 @@
     },
     "Utiliser ce payload" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use this payload"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91325,6 +92616,12 @@
     },
     "Vault à restaurer" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault to restore"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91332,10 +92629,15 @@
           }
         }
       }
-
     },
     "Vault créé" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault created"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91343,14 +92645,13 @@
           }
         }
       }
-
     },
     "Vault écrit dans %@:%@/ghost-vault-AAAA-MM-JJ.rclonebackup" : {
       "localizations" : {
-        "zh-Hans" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "保险库已写入 %1$@:%2$@/ghost-vault-AAAA-MM-JJ.rclonebackup"
+            "value" : "Vault written to %@:%@/ghost-vault-YYYY-MM-DD.rclonebackup"
           }
         },
         "fr" : {
@@ -91358,11 +92659,23 @@
             "state" : "new",
             "value" : "Vault écrit dans %1$@:%2$@/ghost-vault-AAAA-MM-JJ.rclonebackup"
           }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保险库已写入 %1$@:%2$@/ghost-vault-AAAA-MM-JJ.rclonebackup"
+          }
         }
       }
     },
     "Vault sélectionné" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected vault"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91370,10 +92683,15 @@
           }
         }
       }
-
     },
     "vaults connus" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "known vaults"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91381,10 +92699,15 @@
           }
         }
       }
-
     },
     "Vaults connus" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Known vaults"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91392,10 +92715,15 @@
           }
         }
       }
-
     },
     "Vaults connus sur cet appareil" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaults known on this device"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -91403,7 +92731,6 @@
           }
         }
       }
-
     },
     "Vérification : %lld / %lld" : {
       "localizations" : {
@@ -92040,6 +93367,12 @@
     },
     "Vers un autre iPhone, Mac ou iPad" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To another iPhone, Mac or iPad"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -92052,6 +93385,12 @@
     },
     "Version Ghost Vault non supportée : v%lld. Mets à jour l'app." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unsupported Ghost Vault version: v%lld. Update the app."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -92059,10 +93398,15 @@
           }
         }
       }
-
     },
     "Version Handoff inconnue : « %@ ». Mets à jour l’app." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown Handoff version: “%@”. Update the app."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -92070,7 +93414,6 @@
           }
         }
       }
-
     },
     "Version history" : {
       "localizations" : {
@@ -92078,6 +93421,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Versionsverlauf"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version history"
           }
         },
         "es" : {
@@ -92912,6 +94261,12 @@
             "value" : "Geschwindigkeit, die beim Start einer Audiospur angewendet wird (praktisch für Podcasts und Hörbücher)."
           }
         },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speed applied when an audio track starts (handy for podcasts and audiobooks)."
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
@@ -92946,6 +94301,12 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Standardgeschwindigkeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default speed"
           }
         },
         "es" : {
@@ -93377,6 +94738,12 @@
     },
     "Vos remotes" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your remotes"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93384,10 +94751,15 @@
           }
         }
       }
-
     },
     "Vos remotes rclone" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your rclone remotes"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93395,7 +94767,6 @@
           }
         }
       }
-
     },
     "WebDAV (Nextcloud, ownCloud, Synology…)" : {
       "localizations" : {
@@ -93874,6 +95245,12 @@
     },
     "Coller (%@, déplacer)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste (%@, move)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93884,6 +95261,12 @@
     },
     "Coller (%@, copier)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste (%@, copy)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93894,6 +95277,12 @@
     },
     "Upload ajouté à la file." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upload added to the queue."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93904,6 +95293,12 @@
     },
     "Échec upload : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upload failed: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93914,6 +95309,12 @@
     },
     "Upload Photos ajouté à la file." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos upload added to the queue."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93924,6 +95325,12 @@
     },
     "Échec upload Photos : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos upload failed: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93934,6 +95341,12 @@
     },
     "Collage avec écrasement en cours dans la file de transferts." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasting with overwrite in the transfer queue."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93944,6 +95357,12 @@
     },
     "Collage en cours dans la file de transferts." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pasting in the transfer queue."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93954,6 +95373,12 @@
     },
     "Échec du collage : %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste failed: %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93964,6 +95389,12 @@
     },
     "Créer ou copier un lien public" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create or copy a public link"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93974,6 +95405,12 @@
     },
     "Lien CDN personnalisé" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom CDN link"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93984,6 +95421,12 @@
     },
     "Domaine CDN de %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CDN domain for %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93994,6 +95437,12 @@
     },
     "Préfixe de chemin à supprimer (facultatif)" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Path prefix to remove (optional)"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94004,6 +95453,12 @@
     },
     "Enregistrer" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94024,6 +95479,12 @@
     },
     "Le domaine doit pointer vers la racine publique de ce remote ou de ce bucket. L’app ajoute automatiquement le chemin du fichier ; elle ne modifie pas les permissions du stockage. Si le chemin commence par un préfixe de bucket, saisis-le dans le champ facultatif pour le retirer de l’URL CDN." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The domain must point to the public root of this remote or bucket. The app adds the file path automatically; it doesn't change storage permissions. If the path starts with a bucket prefix, enter it in the optional field to remove it from the CDN URL."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94034,6 +95495,12 @@
     },
     "Lien public rclone" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "rclone public link"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94044,6 +95511,12 @@
     },
     "Vérification de la compatibilité…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking compatibility…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94054,6 +95527,12 @@
     },
     "Génération…" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating…"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94064,6 +95543,12 @@
     },
     "Générer via rclone" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generate with rclone"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94074,6 +95559,12 @@
     },
     "Ce backend ne signale pas la création de liens publics. Configure un domaine CDN ci-dessus." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This backend doesn't report public link creation. Set up a CDN domain above."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94084,6 +95575,12 @@
     },
     "Selon le fournisseur, générer ce lien peut rendre le fichier accessible à toute personne qui possède l’URL." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Depending on the provider, generating this link may make the file accessible to anyone who has the URL."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94094,6 +95591,12 @@
     },
     "Lien public" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Public link"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94104,6 +95607,12 @@
     },
     "Domaine CDN supprimé." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CDN domain removed."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94114,6 +95623,12 @@
     },
     "Copier l’URL" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy URL"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94124,6 +95639,12 @@
     },
     "Lien copié." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link copied."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94134,6 +95655,12 @@
     },
     "Markdown copié." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown copied."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94144,6 +95671,12 @@
     },
     "Copier en Markdown" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy as Markdown"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94154,6 +95687,12 @@
     },
     "Partager le lien" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share link"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94164,6 +95703,12 @@
     },
     "Saisis un domaine HTTP(S) valide, sans identifiants." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a valid HTTP(S) domain, without credentials."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94174,6 +95719,12 @@
     },
     "Domaine CDN enregistré." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CDN domain saved."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94184,6 +95735,12 @@
     },
     "Domaine CDN personnalisé" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Custom CDN domain"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94204,6 +95761,12 @@
     },
     "Ce domaine est enregistré uniquement sur cet appareil pour le remote « %@ ». Il doit déjà servir publiquement la racine du bucket. Pour Qiniu Kodo ou un autre backend qui renvoie le bucket dans le chemin, saisis ici le préfixe à retirer, par exemple `aab`." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This domain is saved only on this device for the remote “%@”. It must already serve the bucket root publicly. For Qiniu Kodo or another backend that returns the bucket in the path, enter the prefix to remove here, for example `aab`."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94214,6 +95777,12 @@
     },
     "Lien natif rclone" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Native rclone link"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94224,6 +95793,12 @@
     },
     "Ce backend prend en charge les liens publics." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This backend supports public links."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94234,6 +95809,12 @@
     },
     "Ce backend ne signale pas la prise en charge des liens publics." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This backend doesn't report public link support."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94244,6 +95825,12 @@
     },
     "Liens publics · %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Public links · %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94254,6 +95841,12 @@
     },
     "Configurer les liens publics de %@" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set up public links for %@"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94264,6 +95857,12 @@
     },
     "Configure un domaine CDN personnalisé" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Set up a custom CDN domain"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94274,6 +95873,12 @@
     },
     "Liens publics / CDN" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Public links / CDN"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94284,6 +95889,12 @@
     },
     "Ajouter ou uploader" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add or upload"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94294,6 +95905,12 @@
     },
     "Crée un dossier ou choisis des fichiers et photos à envoyer" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a folder or choose files and photos to upload"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94304,6 +95921,12 @@
     },
     "Copier en HTML" : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy as HTML"
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94314,10 +95937,1474 @@
     },
     "HTML copié." : {
       "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML copied."
+          }
+        },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML 已复制。"
+          }
+        }
+      }
+    },
+    "En cours de lecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Now playing"
+          }
+        }
+      }
+    },
+    "Dossier vide ou inaccessible : %@:%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty or inaccessible folder: %@:%@"
+          }
+        }
+      }
+    },
+    "Listing impossible pour %@:%@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to list %@:%@ — %@"
+          }
+        }
+      }
+    },
+    "Échec du téléchargement de %@ — %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download of %@ failed — %@"
+          }
+        }
+      }
+    },
+    "Cache effacé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cache cleared."
+          }
+        }
+      }
+    },
+    " · déjà chiffré (on chiffre quand même)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " · already encrypted (still encrypted again)"
+          }
+        }
+      }
+    },
+    "Au moins %lld caractères" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "At least %lld characters"
+          }
+        }
+      }
+    },
+    "Confirmation identique" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirmation matches"
+          }
+        }
+      }
+    },
+    "%@ en cours…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ in progress…"
+          }
+        }
+      }
+    },
+    "Copie" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "Déplacement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move"
+          }
+        }
+      }
+    },
+    "Envoi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upload"
+          }
+        }
+      }
+    },
+    "Suppression" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deletion"
+          }
+        }
+      }
+    },
+    "Téléchargement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download"
+          }
+        }
+      }
+    },
+    "requis" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "required"
+          }
+        }
+      }
+    },
+    "sécurisé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "secure"
+          }
+        }
+      }
+    },
+    "%lld transferts en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld transfers in progress"
+          }
+        }
+      }
+    },
+    "1 transfert en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 transfer in progress"
+          }
+        }
+      }
+    },
+    "Sauvegarde photos lancée — %lld envoyée(s), %lld à revoir." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo backup started — %lld uploaded, %lld to review."
+          }
+        }
+      }
+    },
+    "Sauvegarde photos lancée — %lld élément(s) traité(s)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo backup started — %lld item(s) processed."
+          }
+        }
+      }
+    },
+    "%lld élément(s) copié(s) — collez-les dans un autre dossier." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item(s) copied — paste them into another folder."
+          }
+        }
+      }
+    },
+    "%lld élément(s) coupé(s) — collez-les dans un autre dossier." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item(s) cut — paste them into another folder."
+          }
+        }
+      }
+    },
+    "%lld élément(s) déplacé(s) à la corbeille." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item(s) moved to the trash."
+          }
+        }
+      }
+    },
+    "Ajouté aux favoris." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added to favorites."
+          }
+        }
+      }
+    },
+    "Impossible de créer le dossier : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to create the folder: %@"
+          }
+        }
+      }
+    },
+    "Le nom de dossier ne peut pas contenir « / »." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The folder name can't contain “/”."
+          }
+        }
+      }
+    },
+    "Retiré des favoris." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Removed from favorites."
+          }
+        }
+      }
+    },
+    "Supprimer ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete?"
+          }
+        }
+      }
+    },
+    "Supprimer « %@ » ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete “%@”?"
+          }
+        }
+      }
+    },
+    "Téléchargement ajouté à la file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download added to the queue."
+          }
+        }
+      }
+    },
+    "« %@ » est dans la corbeille (30 jours)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is in the trash (30 days)."
+          }
+        }
+      }
+    },
+    "Échec de la mise à la corbeille : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't move to the trash: %@"
+          }
+        }
+      }
+    },
+    "Échec de la suppression : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deletion failed: %@"
+          }
+        }
+      }
+    },
+    "Échec de téléchargement : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download failed: %@"
+          }
+        }
+      }
+    },
+    "Chiffrement côté client" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On-device encryption"
+          }
+        }
+      }
+    },
+    "La création et la restauration demandent Face ID / Touch ID (ou le mot de passe de l'appareil en fallback)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Creating and restoring require Face ID / Touch ID (or the device passcode as a fallback)."
+          }
+        }
+      }
+    },
+    "La passphrase ouvre le vault sur n'importe quel appareil, indépendamment du Keychain local." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The passphrase opens the vault on any device, independently of the local Keychain."
+          }
+        }
+      }
+    },
+    "Pas de serveur tiers. Le vault atterrit dans un remote que tu choisis. La passphrase ne quitte jamais l'app." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No third-party server. The vault is stored in a remote you choose. The passphrase never leaves the app."
+          }
+        }
+      }
+    },
+    "Portable" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portable"
+          }
+        }
+      }
+    },
+    "Sans compte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No account"
+          }
+        }
+      }
+    },
+    "Scellé par biométrie" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sealed with biometrics"
+          }
+        }
+      }
+    },
+    "Ton rclone.conf est chiffré (ChaCha20-Poly1305) avec une clé dérivée de ta passphrase avant de quitter l'app. On chiffre même si le remote cible est déjà un `crypt` rclone." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your rclone.conf is encrypted (ChaCha20-Poly1305) with a key derived from your passphrase before it leaves the app. It's encrypted even if the target remote is already an rclone `crypt`."
+          }
+        }
+      }
+    },
+    "Vault supprimé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vault deleted"
+          }
+        }
+      }
+    },
+    "Le fichier .rclonebackup ne contient pas un payload HND1: valide." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The .rclonebackup file doesn't contain a valid HND1: payload."
+          }
+        }
+      }
+    },
+    "Le presse-papiers ne contient pas de payload HND1: valide." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The clipboard doesn't contain a valid HND1: payload."
+          }
+        }
+      }
+    },
+    "Les 6 mots doivent être remplis." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All 6 words are required."
+          }
+        }
+      }
+    },
+    "Échec de lecture : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to read: %@"
+          }
+        }
+      }
+    },
+    "Impossible d'ouvrir le partage : aucune fenêtre active." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to open the share sheet: no active window."
+          }
+        }
+      }
+    },
+    "Impossible de préparer le fichier : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to prepare the file: %@"
+          }
+        }
+      }
+    },
+    "Payload copié (expire dans 1 h)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Payload copied (expires in 1 h)"
+          }
+        }
+      }
+    },
+    "Écriture impossible : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to write: %@"
+          }
+        }
+      }
+    },
+    "Le QR scanné n'est pas un payload Handoff P2P." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The scanned QR code is not a P2P Handoff payload."
+          }
+        }
+      }
+    },
+    "Payload Handoff détecté. Va dans Réglages → Handoff P2P → Recevoir pour saisir la passphrase." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Handoff payload detected. Go to Settings → P2P Handoff → Receive to enter the passphrase."
+          }
+        }
+      }
+    },
+    "Garder les deux" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep both"
+          }
+        }
+      }
+    },
+    "Impossible de démarrer ASWebAuthenticationSession" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to start ASWebAuthenticationSession"
+          }
+        }
+      }
+    },
+    "Mode manuel : colle le token JSON obtenu via `rclone authorize %@` sur un poste avec un navigateur." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manual mode: paste the JSON token obtained with `rclone authorize %@` on a computer with a browser."
+          }
+        }
+      }
+    },
+    "Réponse non-HTTP" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non-HTTP response"
+          }
+        }
+      }
+    },
+    "Universal Links requis pour ce backend (Drive/OneDrive). Utilise « Coller token » en attendant." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Universal Links are required for this backend (Drive/OneDrive). Use “Paste token” in the meantime."
+          }
+        }
+      }
+    },
+    "Coller une valeur d'abord." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste a value first."
+          }
+        }
+      }
+    },
+    "Compris" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Got it"
+          }
+        }
+      }
+    },
+    "Échec : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed: %@"
+          }
+        }
+      }
+    },
+    "Échec de l'application de la limite : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to apply the limit: %@"
+          }
+        }
+      }
+    },
+    "%lld photos sauvegardées." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld photos backed up."
+          }
+        }
+      }
+    },
+    "%lld sauvegardée(s), %lld échec(s)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld backed up, %lld failed."
+          }
+        }
+      }
+    },
+    "%lld échecs — voir les détails dans Rclone GUI." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld failures — see details in Rclone GUI."
+          }
+        }
+      }
+    },
+    "1 photo sauvegardée." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 photo backed up."
+          }
+        }
+      }
+    },
+    "1 échec — voir les détails dans Rclone GUI." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 failure — see details in Rclone GUI."
+          }
+        }
+      }
+    },
+    "Synchro Photos interrompue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos sync interrupted"
+          }
+        }
+      }
+    },
+    "Synchro Photos terminée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos sync complete"
+          }
+        }
+      }
+    },
+    "Acces a la phototheque refuse ou limite sans selection exploitable." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photo library access is denied or limited with no usable selection."
+          }
+        }
+      }
+    },
+    "Asset PhotoKit introuvable." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PhotoKit asset not found."
+          }
+        }
+      }
+    },
+    "Aucune ressource originale exportable." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No original resource to export."
+          }
+        }
+      }
+    },
+    "Fichier manquant sur le remote — re-upload programmé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File missing on the remote — re-upload scheduled"
+          }
+        }
+      }
+    },
+    "Job rclone échoué" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "rclone job failed"
+          }
+        }
+      }
+    },
+    "Upload PhotoSync échoué" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PhotoSync upload failed"
+          }
+        }
+      }
+    },
+    "%lld hash différents" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld hash mismatches"
+          }
+        }
+      }
+    },
+    "%lld manquantes (re-upload programmé)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld missing (re-upload scheduled)"
+          }
+        }
+      }
+    },
+    "%lld non vérifiables" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld unverifiable"
+          }
+        }
+      }
+    },
+    "%lld photo(s) ignorée(s) remise(s) en file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld skipped photo(s) queued again."
+          }
+        }
+      }
+    },
+    "%lld photo(s) remise(s) en file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld photo(s) queued again."
+          }
+        }
+      }
+    },
+    "%lld échec(s) supprimé(s) de l'historique." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld failure(s) removed from the history."
+          }
+        }
+      }
+    },
+    "Annulation…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelling…"
+          }
+        }
+      }
+    },
+    "Annuler et vider la file locale" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel and clear the local queue"
+          }
+        }
+      }
+    },
+    "Annuler la synchronisation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel sync"
+          }
+        }
+      }
+    },
+    "Annuler la synchronisation Photos ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel Photos sync?"
+          }
+        }
+      }
+    },
+    "Configuration enregistrée." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuration saved."
+          }
+        }
+      }
+    },
+    "Continuer la synchronisation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep syncing"
+          }
+        }
+      }
+    },
+    "La synchronisation sera arrêtée et désactivée. L'index et la file locale seront effacés pour vous permettre de changer les albums et le dossier. Les fichiers déjà envoyés sur le remote ne seront pas supprimés." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syncing will be stopped and turned off. The local index and queue will be cleared so you can change the albums and folder. Files already uploaded to the remote won't be deleted."
+          }
+        }
+      }
+    },
+    "Synchro complète lancée. %lld ajoutés à la file, %lld en attente." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Full sync started. %lld added to the queue, %lld pending."
+          }
+        }
+      }
+    },
+    "Synchro lancée pour les %lld photos autorisées. L'accès Photos est limité." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync started for the %lld allowed photos. Photos access is limited."
+          }
+        }
+      }
+    },
+    "Synchronisation annulée. %lld élément(s) retiré(s) de la file locale. Les fichiers distants sont conservés." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync cancelled. %lld item(s) removed from the local queue. Remote files are kept."
+          }
+        }
+      }
+    },
+    "Synchronisation annulée. La file locale est vide." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync cancelled. The local queue is empty."
+          }
+        }
+      }
+    },
+    "Vérification : " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verification: "
+          }
+        }
+      }
+    },
+    "Ignorés" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skipped"
+          }
+        }
+      }
+    },
+    "https://img.example.com" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://img.example.com"
+          }
+        }
+      }
+    },
+    "Le remote « %@ » est toujours présent après la suppression. Redémarre l’app puis réessaie ; si ça persiste, envoie les logs depuis Réglages → Logs." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The remote “%@” is still there after deletion. Restart the app and try again; if it keeps happening, send the logs from Settings → Logs."
+          }
+        }
+      }
+    },
+    "Aucun remote n'est configuré." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No remote is configured."
+          }
+        }
+      }
+    },
+    "Aucune question en attente." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No pending question."
+          }
+        }
+      }
+    },
+    "Le fichier n'a pas pu être préparé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file could not be prepared."
+          }
+        }
+      }
+    },
+    "Configuration effacée." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuration erased."
+          }
+        }
+      }
+    },
+    "Essai à 7 jours · fermeture…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7-day trial · closing…"
+          }
+        }
+      }
+    },
+    " — nouvelle tentative %lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " — retrying %lld/%lld"
+          }
+        }
+      }
+    },
+    " — retry lancé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " — retry started"
+          }
+        }
+      }
+    },
+    "Annulé par l'utilisateur" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelled by the user"
+          }
+        }
+      }
+    },
+    "Copie de %lld élément(s)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copying %lld item(s)"
+          }
+        }
+      }
+    },
+    "Déplacement de %lld élément(s)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moving %lld item(s)"
+          }
+        }
+      }
+    },
+    "Le retry d'un upload n'est pas supporté — relancez l'upload depuis le dossier d'origine." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retrying an upload isn't supported — start the upload again from the original folder."
+          }
+        }
+      }
+    },
+    "Le retry d'une suppression n'est pas supporté — réessayez depuis le dossier." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retrying a deletion isn't supported — try again from the folder."
+          }
+        }
+      }
+    },
+    "Métadonnées du téléchargement incomplètes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incomplete download metadata."
+          }
+        }
+      }
+    },
+    "Synchronisation de %lld élément(s)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Syncing %lld item(s)"
+          }
+        }
+      }
+    },
+    "Transfert de %lld élément(s)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transferring %lld item(s)"
+          }
+        }
+      }
+    },
+    "Type de transfert non supporté." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unsupported transfer type."
+          }
+        }
+      }
+    },
+    "Téléchargement %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download %@"
+          }
+        }
+      }
+    },
+    "Téléchargement de %lld éléments" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading %lld items"
+          }
+        }
+      }
+    },
+    "Une suppression ne peut pas être reprise." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A deletion can't be resumed."
+          }
+        }
+      }
+    },
+    "Upload de %lld éléments" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uploading %lld items"
+          }
+        }
+      }
+    },
+    "Échec inconnu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown failure"
+          }
+        }
+      }
+    },
+    "%@ de %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ of %@, %@"
+          }
+        }
+      }
+    },
+    "%@ sur %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ of %@"
+          }
+        }
+      }
+    },
+    "Supprimer dans %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete in %@"
+          }
+        }
+      }
+    },
+    "Synchronisation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync"
+          }
+        }
+      }
+    },
+    "Synchronisation PhotoSync" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PhotoSync sync"
+          }
+        }
+      }
+    },
+    "Transfert" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transfer"
+          }
+        }
+      }
+    },
+    "Upload" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upload"
+          }
+        }
+      }
+    },
+    "photothèque → %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "photo library → %@"
+          }
+        }
+      }
+    },
+    "%lld pour cent" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld percent"
+          }
+        }
+      }
+    },
+    "%lld élément(s) retiré(s) de la file locale. Les fichiers distants sont conservés." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item(s) removed from the local queue. Remote files are kept."
+          }
+        }
+      }
+    },
+    "Annuler PhotoSync et vider la file locale" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel PhotoSync and clear the local queue"
+          }
+        }
+      }
+    },
+    "ETA %lld secondes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ETA %lld seconds"
+          }
+        }
+      }
+    },
+    "La file locale est vide. Les fichiers distants sont conservés." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local queue is empty. Remote files are kept."
+          }
+        }
+      }
+    },
+    "Synchro Photos annulée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos sync cancelled"
+          }
+        }
+      }
+    },
+    "débit %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "speed %@"
+          }
+        }
+      }
+    },
+    "%lld élément(s) supprimé(s) définitivement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld item(s) permanently deleted."
+          }
+        }
+      }
+    },
+    "Aucun élément n'a pu être supprimé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No items could be deleted."
+          }
+        }
+      }
+    },
+    "« %@ » restauré." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” restored."
+          }
+        }
+      }
+    },
+    "Échec de restauration : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore failed: %@"
+          }
+        }
+      }
+    },
+    "Échec de suppression : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deletion failed: %@"
+          }
+        }
+      }
+    },
+    "Le mot de passe normal de ton compte Apple — PAS un mot de passe d'app ni un mot de passe unique (rejetés par Apple). L'email Apple ID se remplit dans le formulaire principal." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your normal Apple Account password — NOT an app-specific or one-time password (Apple rejects those). The Apple ID email goes in the main form."
+          }
+        }
+      }
+    },
+    "Un code 2FA te sera demandé à l'étape « Récapitulatif » (test ou création)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You'll be asked for a 2FA code at the “Summary” step (test or creation)."
+          }
+        }
+      }
+    },
+    "À l'étape précédente du wizard, remplis aussi « Email Apple ID » et choisis le service (iCloud Drive ou iCloud Photos)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the previous step of the wizard, also fill in “Apple ID email” and choose the service (iCloud Drive or iCloud Photos)."
+          }
+        }
+      }
+    },
+    "L'obtention du jeton de session Apple après le code 2FA peut prendre plusieurs minutes — laisse l'écran ouvert." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getting the Apple session token after the 2FA code can take several minutes — keep this screen open."
+          }
+        }
+      }
+    },
+    "Sur ton iPhone : Réglages → [ton nom] → iCloud → active « Accéder aux données iCloud sur le web »." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On your iPhone: Settings → [your name] → iCloud → turn on “Access iCloud Data on the Web”."
+          }
+        }
+      }
+    },
+    "Active la 2FA sur ton compte Apple si pas déjà fait (obligatoire)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on two-factor authentication for your Apple Account if you haven't already (required)."
+          }
+        }
+      }
+    },
+    "Utilise ton mot de passe Apple ID HABITUEL (celui de ton compte) — Apple refuse les mots de passe « spécifiques à une app » et les mots de passe uniques." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use your REGULAR Apple ID password (the one for your account) — Apple rejects app-specific passwords and one-time passwords."
+          }
+        }
+      }
+    },
+    "Colle ton mot de passe ci-dessous." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste your password below."
           }
         }
       }

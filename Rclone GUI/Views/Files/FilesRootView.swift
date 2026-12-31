@@ -745,7 +745,7 @@ private struct ActiveTransfersBanner: View {
 
     private var headlineText: String {
         let n = transfers.count
-        return n == 1 ? "1 transfert en cours" : "\(n) transferts en cours"
+        return n == 1 ? String(localized: "1 transfert en cours") : String(localized: "\(n) transferts en cours")
     }
 
     private var subtitleText: String {

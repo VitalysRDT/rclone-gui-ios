@@ -202,8 +202,8 @@ struct FieldRow: View {
 
     private var accessibilityLabel: String {
         var components: [String] = [spec.label]
-        if spec.required { components.append("requis") }
-        if spec.sensitive { components.append("sécurisé") }
+        if spec.required { components.append(String(localized: "requis")) }
+        if spec.sensitive { components.append(String(localized: "sécurisé")) }
         return components.joined(separator: ", ")
     }
 }

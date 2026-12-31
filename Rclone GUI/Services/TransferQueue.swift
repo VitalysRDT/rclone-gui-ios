@@ -328,7 +328,7 @@ public final class TransferQueue {
         conflictPolicy: LocalConflictPolicy
     ) async throws -> TransferBatch {
         let batch = TransferBatch(
-            title: entries.count == 1 ? "Téléchargement \(entries[0].name)" : "Téléchargement de \(entries.count) éléments",
+            title: entries.count == 1 ? String(localized: "Téléchargement \(entries[0].name)") : String(localized: "Téléchargement de \(entries.count) éléments"),
             kind: .download,
             totalItems: entries.count
         )
@@ -450,7 +450,7 @@ public final class TransferQueue {
         sourceKind: TransferSourceKind = .localFile
     ) async throws -> TransferBatch {
         let batch = TransferBatch(
-            title: localURLs.count == 1 ? "Upload \(localURLs[0].lastPathComponent)" : "Upload de \(localURLs.count) éléments",
+            title: localURLs.count == 1 ? "Upload \(localURLs[0].lastPathComponent)" : String(localized: "Upload de \(localURLs.count) éléments"),
             kind: .upload,
             totalItems: localURLs.count
         )
@@ -759,7 +759,7 @@ public final class TransferQueue {
         }
         transfer.jobID = nil
         transfer.status = .failed
-        transfer.lastError = "Annulé par l'utilisateur"
+        transfer.lastError = String(localized: "Annulé par l'utilisateur")
         transfer.finishedAt = .now
         transfer.currentFilename = nil
         try? modelContext?.save()
@@ -972,11 +972,11 @@ public final class TransferQueue {
                     srcFs: "\(srcRemote):\(t.sourcePath)",
                     dstFs: "\(dstRemote):\(t.destinationPath)")
             default:
-                throw TransferQueueError.cannotRetry("Type de transfert non supporté.")
+                throw TransferQueueError.cannotRetry(String(localized: "Type de transfert non supporté."))
             }
 
         case .delete:
-            throw TransferQueueError.cannotRetry("Une suppression ne peut pas être reprise.")
+            throw TransferQueueError.cannotRetry(String(localized: "Une suppression ne peut pas être reprise."))
         }
     }
 
@@ -1530,7 +1530,7 @@ public final class TransferQueue {
         switch transfer.kind {
         case .download:
             guard let srcRemote = transfer.sourceRemote, !transfer.destinationPath.isEmpty else {
-                throw TransferQueueError.cannotRetry("Métadonnées du téléchargement incomplètes.")
+                throw TransferQueueError.cannotRetry(String(localized: "Métadonnées du téléchargement incomplètes."))
             }
             try await enqueueDownload(
                 remote: srcRemote,
@@ -1567,17 +1567,17 @@ public final class TransferQueue {
 
         case .upload:
             throw TransferQueueError.cannotRetry(
-                "Le retry d'un upload n'est pas supporté — relancez l'upload depuis le dossier d'origine."
+                String(localized: "Le retry d'un upload n'est pas supporté — relancez l'upload depuis le dossier d'origine.")
             )
 
         case .delete:
             throw TransferQueueError.cannotRetry(
-                "Le retry d'une suppression n'est pas supporté — réessayez depuis le dossier."
+                String(localized: "Le retry d'une suppression n'est pas supporté — réessayez depuis le dossier.")
             )
         }
 
         // Annotate the original transfer so the UI can collapse old failures.
-        transfer.lastError = (transfer.lastError ?? "Échec") + " — retry lancé"
+        transfer.lastError = (transfer.lastError ?? String(localized: "Échec")) + String(localized: " — retry lancé")
         try? modelContext?.save()
     }
 
@@ -1975,7 +1975,7 @@ public final class TransferQueue {
                         autoRetryCounts[key] = attempt
                         let budget = retryBudget(for: status.error)
                         transfer.status = .failed
-                        transfer.lastError = (status.error ?? "Échec") + " — nouvelle tentative \(attempt)/\(budget)"
+                        transfer.lastError = (status.error ?? String(localized: "Échec")) + String(localized: " — nouvelle tentative \(attempt)/\(budget)")
                         transfer.finishedAt = .now
                         try? modelContext?.save()
                         await LogService.shared.log(
@@ -2008,7 +2008,7 @@ public final class TransferQueue {
                         break
                     } else {
                         transfer.status = .failed
-                        transfer.lastError = status.error ?? "Échec inconnu"
+                        transfer.lastError = status.error ?? String(localized: "Échec inconnu")
                         updateBatch(transfer.batchID, completedDelta: 0, failedDelta: 1)
                         if transfer.sourceKind == .photoLibrary {
                             PhotoSyncService.shared.transferDidFinish(
@@ -2415,14 +2415,12 @@ public final class TransferQueue {
     }
 
     private func remoteBatchTitle(kind: TransferKind, count: Int) -> String {
-        let action: String
         switch kind {
-        case .copy: action = "Copie"
-        case .move: action = "Déplacement"
-        case .sync: action = "Synchronisation"
-        default: action = "Transfert"
+        case .copy: return String(localized: "Copie de \(count) élément(s)")
+        case .move: return String(localized: "Déplacement de \(count) élément(s)")
+        case .sync: return String(localized: "Synchronisation de \(count) élément(s)")
+        default: return String(localized: "Transfert de \(count) élément(s)")
         }
-        return count == 1 ? "\(action) d'un élément" : "\(action) de \(count) éléments"
     }
 
     private func isDirectory(_ url: URL) -> Bool {

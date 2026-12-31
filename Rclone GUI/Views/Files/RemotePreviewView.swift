@@ -165,7 +165,7 @@ struct RemoteExternalOpenHost: View {
                     ContentUnavailableView {
                         Label("Ouverture impossible", systemImage: "exclamationmark.triangle")
                     } description: {
-                        Text(error ?? "Le fichier n'a pas pu être préparé.")
+                        Text(error ?? String(localized: "Le fichier n'a pas pu être préparé."))
                     }
                 }
             }
@@ -300,7 +300,7 @@ private struct MacFilePreparationHost: View {
                     ContentUnavailableView {
                         Label("Aperçu impossible", systemImage: "exclamationmark.triangle")
                     } description: {
-                        Text(error ?? "Le fichier n'a pas pu être préparé.")
+                        Text(error ?? String(localized: "Le fichier n'a pas pu être préparé."))
                     }
                 }
             }

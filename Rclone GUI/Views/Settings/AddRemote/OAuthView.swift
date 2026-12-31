@@ -172,7 +172,7 @@ struct OAuthView: View {
     private func applyPastedValue(config: OAuthProviderConfig) {
         let trimmed = pastedValue.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else {
-            validationError = "Coller une valeur d'abord."
+            validationError = String(localized: "Coller une valeur d'abord.")
             return
         }
 

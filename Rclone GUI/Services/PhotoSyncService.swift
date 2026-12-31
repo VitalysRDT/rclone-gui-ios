@@ -813,7 +813,7 @@ public final class PhotoSyncService: NSObject, PHPhotoLibraryChangeObserver {
                 asset.status = .failed
                 asset.retryCount += 1
                 asset.lastError = transfers.first { $0.status == .failed }?.lastError
-                    ?? "Upload PhotoSync échoué"
+                    ?? String(localized: "Upload PhotoSync échoué")
             } else if staleAttempt {
                 // Some transfers still .running but the last attempt is old —
                 // most likely an orphan (poll task dropped at app relaunch).
@@ -2479,7 +2479,7 @@ public final class PhotoSyncService: NSObject, PHPhotoLibraryChangeObserver {
                 throw NSError(
                     domain: "rclone.job",
                     code: jobID,
-                    userInfo: [NSLocalizedDescriptionKey: status.error ?? "Job rclone échoué"]
+                    userInfo: [NSLocalizedDescriptionKey: status.error ?? String(localized: "Job rclone échoué")]
                 )
             }
         }
@@ -2503,7 +2503,7 @@ public final class PhotoSyncService: NSObject, PHPhotoLibraryChangeObserver {
         if !success {
             record.status = .failed
             record.retryCount += 1
-            record.lastError = error ?? "Upload PhotoSync échoué"
+            record.lastError = error ?? String(localized: "Upload PhotoSync échoué")
             try? modelContext.save()
             scheduleContinuationIfNeeded()
             return
@@ -2696,7 +2696,7 @@ public final class PhotoSyncService: NSObject, PHPhotoLibraryChangeObserver {
                         asset.remoteHash = nil
                         asset.completedAt = nil
                         asset.retryCount = 0
-                        asset.lastError = "Fichier manquant sur le remote — re-upload programmé"
+                        asset.lastError = String(localized: "Fichier manquant sur le remote — re-upload programmé")
                     }
                 }
 
@@ -3608,11 +3608,11 @@ public enum PhotoSyncError: LocalizedError {
     public var errorDescription: String? {
         switch self {
         case .authorizationDenied:
-            return "Acces a la phototheque refuse ou limite sans selection exploitable."
+            return String(localized: "Acces a la phototheque refuse ou limite sans selection exploitable.")
         case .assetMissing:
-            return "Asset PhotoKit introuvable."
+            return String(localized: "Asset PhotoKit introuvable.")
         case .noExportableResource:
-            return "Aucune ressource originale exportable."
+            return String(localized: "Aucune ressource originale exportable.")
         }
     }
 }

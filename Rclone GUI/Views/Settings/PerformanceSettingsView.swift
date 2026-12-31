@@ -257,7 +257,7 @@ struct PerformanceSettingsView: View {
         do {
             try await TransferQueue.shared.applyBandwidthLimit(bytesPerSecond: bytesPerSecond)
         } catch {
-            transientMessage = "Échec de l'application de la limite : \(error.localizedDescription)"
+            transientMessage = String(localized: "Échec de l'application de la limite : \(error.localizedDescription)")
         }
     }
 
@@ -273,7 +273,7 @@ struct PerformanceSettingsView: View {
             }
             isPaused = newValue
         } catch {
-            transientMessage = "Échec : \(error.localizedDescription)"
+            transientMessage = String(localized: "Échec : \(error.localizedDescription)")
             // Don't flip the toggle — leave it in the previous position so
             // the user knows the action didn't go through.
             isPaused = TransferQueue.shared.isPausedGlobally

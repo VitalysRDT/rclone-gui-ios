@@ -143,18 +143,18 @@ struct EntryRowView: View {
     private func transferLabel(for transfer: Transfer) -> String {
         let action: String
         switch transfer.kind {
-        case .download: action = "Téléchargement"
-        case .upload:   action = "Envoi"
-        case .move:     action = "Déplacement"
-        case .copy:     action = "Copie"
+        case .download: action = String(localized: "Téléchargement")
+        case .upload:   action = String(localized: "Envoi")
+        case .move:     action = String(localized: "Déplacement")
+        case .copy:     action = String(localized: "Copie")
         case .sync:     action = "Sync"
-        case .delete:   action = "Suppression"
+        case .delete:   action = String(localized: "Suppression")
         }
         if transfer.bytesTotal > 0 {
             let pct = Int(progressValue(for: transfer) / progressTotal(for: transfer) * 100)
             return "\(action) — \(pct)% · \(formatBytes(clampedBytesTransferred(for: transfer))) / \(formatBytes(transfer.bytesTotal))"
         }
-        return "\(action) en cours…"
+        return String(localized: "\(action) en cours…")
     }
 
     private func clampedBytesTransferred(for transfer: Transfer) -> Int64 {

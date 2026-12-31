@@ -101,7 +101,7 @@ struct CreateVaultView: View {
                                     .foregroundStyle(remote.isCrypt ? .indigo : .blue)
                                 VStack(alignment: .leading) {
                                     Text(remote.name).foregroundStyle(.primary)
-                                    Text(remote.type + (remote.isCrypt ? " · déjà chiffré (on chiffre quand même)" : ""))
+                                    Text(remote.type + (remote.isCrypt ? String(localized: " · déjà chiffré (on chiffre quand même)") : ""))
                                         .font(.caption)
                                         .foregroundStyle(.secondary)
                                 }
@@ -259,8 +259,8 @@ struct CreateVaultView: View {
 
     private var passphraseChecks: [(label: String, ok: Bool)] {
         [
-            ("Au moins \(GhostVault.minPassphraseLength) caractères", passphrase.count >= GhostVault.minPassphraseLength),
-            ("Confirmation identique", passphrase == passphraseConfirm && !passphrase.isEmpty)
+            (String(localized: "Au moins \(GhostVault.minPassphraseLength) caractères"), passphrase.count >= GhostVault.minPassphraseLength),
+            (String(localized: "Confirmation identique"), passphrase == passphraseConfirm && !passphrase.isEmpty)
         ]
     }
 

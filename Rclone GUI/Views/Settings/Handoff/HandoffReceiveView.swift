@@ -402,7 +402,7 @@ struct HandoffReceiveView: View {
             #if os(iOS)
             showQRScanner = true
             #else
-            error = "Le scan caméra n'est disponible que sur iOS. Sur Mac, colle le payload ou choisis un fichier .rclonebackup."
+            error = String(localized: "Le scan caméra n'est disponible que sur iOS. Sur Mac, colle le payload ou choisis un fichier .rclonebackup.")
             #endif
         case .file:
             showFilePicker = true
@@ -418,7 +418,7 @@ struct HandoffReceiveView: View {
                 payload = extracted
                 Task { await inspect() }
             } else {
-                error = "Le presse-papiers ne contient pas de payload HND1: valide."
+                error = String(localized: "Le presse-papiers ne contient pas de payload HND1: valide.")
             }
         }
     }
@@ -433,10 +433,10 @@ struct HandoffReceiveView: View {
                 payload = extracted
                 Task { await inspect() }
             } else {
-                error = "Le fichier .rclonebackup ne contient pas un payload HND1: valide."
+                error = String(localized: "Le fichier .rclonebackup ne contient pas un payload HND1: valide.")
             }
         } catch {
-            self.error = "Échec de lecture : \(error.localizedDescription)"
+            self.error = String(localized: "Échec de lecture : \(error.localizedDescription)")
         }
     }
 
@@ -462,7 +462,7 @@ struct HandoffReceiveView: View {
         error = nil
         let nonEmpty = passphraseWords.map { $0.trimmingCharacters(in: .whitespaces) }
         guard nonEmpty.count == 6, nonEmpty.allSatisfy({ !$0.isEmpty }) else {
-            error = "Les 6 mots doivent être remplis."
+            error = String(localized: "Les 6 mots doivent être remplis.")
             return
         }
         do {

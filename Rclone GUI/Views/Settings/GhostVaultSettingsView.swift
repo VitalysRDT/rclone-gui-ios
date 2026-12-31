@@ -151,7 +151,7 @@ struct GhostVaultSettingsView: View {
         }
     }
 
-    private func row(systemImage: String, tint: Color, title: String, body: String) -> some View {
+    private func row(systemImage: String, tint: Color, title: LocalizedStringKey, body: LocalizedStringKey) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: systemImage)
                 .font(.callout.weight(.semibold))
@@ -179,7 +179,7 @@ struct GhostVaultSettingsView: View {
     private func delete(_ descriptor: GhostVaultDescriptor) async {
         do {
             try await GhostVaultService.shared.delete(descriptor: descriptor)
-            toast = AppToast(title: "Vault supprimé", severity: .success)
+            toast = AppToast(title: String(localized: "Vault supprimé"), severity: .success)
         } catch {
             toast = AppToast(title: "Erreur", message: error.localizedDescription, severity: .error)
         }

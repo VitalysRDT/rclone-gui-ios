@@ -84,7 +84,7 @@ struct AudioMiniBar: View {
                             .font(.system(size: 14, weight: .semibold))
                             .lineLimit(1)
                             .truncationMode(.middle)
-                        Text(audio.isLoading ? "Chargement…" : subtitle)
+                        Text(audio.isLoading ? String(localized: "Chargement…") : subtitle)
                             .font(.system(size: 11))
                             .foregroundStyle(.secondary)
                             .lineLimit(1)
@@ -131,8 +131,8 @@ struct AudioMiniBar: View {
 
     private var subtitle: String {
         let total = audio.queue.count
-        guard total > 1 else { return "En cours de lecture" }
-        return "Piste \(audio.index + 1) sur \(total)"
+        guard total > 1 else { return String(localized: "En cours de lecture") }
+        return String(localized: "Piste \(audio.index + 1) sur \(total)")
     }
 }
 

@@ -458,7 +458,7 @@ struct FolderView: View {
     }
 
     private var deleteDialogTitle: String {
-        deleteTarget.map { "Supprimer « \($0.name) » ?" } ?? "Supprimer ?"
+        deleteTarget.map { String(localized: "Supprimer « \($0.name) » ?") } ?? String(localized: "Supprimer ?")
     }
 
     /// La cible est passée en paramètre — surtout pas relue depuis `deleteTarget`.
@@ -484,7 +484,7 @@ struct FolderView: View {
                     isDirectory: target.isDirectory,
                     sizeBytes: target.size
                 )
-                transientMessage = "« \(target.name) » est dans la corbeille (30 jours)."
+                transientMessage = String(localized: "« \(target.name) » est dans la corbeille (30 jours).")
                 hapticSuccessTrigger &+= 1
             }
             await load()
@@ -495,7 +495,9 @@ struct FolderView: View {
                 category: "transfer",
                 message: "Échec \(action) \(remote):\(target.pathInRemote) : \(error.localizedDescription)"
             )
-            loadState = .failed("Échec de la \(action) : \(error.localizedDescription)")
+            loadState = .failed(permanent
+                ? String(localized: "Échec de la suppression : \(error.localizedDescription)")
+                : String(localized: "Échec de la mise à la corbeille : \(error.localizedDescription)"))
         }
     }
 
@@ -835,8 +837,9 @@ struct FolderView: View {
 
     private func stageSelected(_ operation: FilesClipboard.Operation) {
         FilesClipboard.shared.stage(entries: selectedEntries, remote: remote, operation: operation)
-        let verb = operation == .copy ? "copié" : "coupé"
-        transientMessage = "\(selectedEntries.count) élément(s) \(verb)(s) — colle-les dans un autre dossier."
+        transientMessage = operation == .copy
+            ? String(localized: "\(selectedEntries.count) élément(s) copié(s) — collez-les dans un autre dossier.")
+            : String(localized: "\(selectedEntries.count) élément(s) coupé(s) — collez-les dans un autre dossier.")
         selectedEntryIDs.removeAll()
         selectionMode = false
         hapticImpactTrigger &+= 1
@@ -870,7 +873,7 @@ struct FolderView: View {
 
                 Button {
                     FilesClipboard.shared.stage(entries: selectedEntries, remote: remote, operation: .cut)
-                    transientMessage = "\(selectedEntries.count) élément(s) coupé(s) — collez-les dans un autre dossier."
+                    transientMessage = String(localized: "\(selectedEntries.count) élément(s) coupé(s) — collez-les dans un autre dossier.")
                     selectedEntryIDs.removeAll()
                     selectionMode = false
                     hapticImpactTrigger &+= 1
@@ -881,7 +884,7 @@ struct FolderView: View {
 
                 Button {
                     FilesClipboard.shared.stage(entries: selectedEntries, remote: remote, operation: .copy)
-                    transientMessage = "\(selectedEntries.count) élément(s) copié(s) — collez-les dans un autre dossier."
+                    transientMessage = String(localized: "\(selectedEntries.count) élément(s) copié(s) — collez-les dans un autre dossier.")
                     selectedEntryIDs.removeAll()
                     selectionMode = false
                     hapticImpactTrigger &+= 1
@@ -1057,7 +1060,7 @@ struct FolderView: View {
         newFolderName = ""
         guard !name.isEmpty else { return }
         guard !name.contains("/") else {
-            transientMessage = "Le nom de dossier ne peut pas contenir « / »."
+            transientMessage = String(localized: "Le nom de dossier ne peut pas contenir « / ».")
             return
         }
         let cleanFolder = path.trimmingCharacters(in: CharacterSet(charactersIn: "/"))
@@ -1070,7 +1073,7 @@ struct FolderView: View {
             )
             await load()
         } catch {
-            transientMessage = "Impossible de créer le dossier : \(error.localizedDescription)"
+            transientMessage = String(localized: "Impossible de créer le dossier : \(error.localizedDescription)")
             await LogService.shared.log(
                 .error, category: "browse",
                 message: "Échec mkdir \(remote):\(newPath) : \(error.localizedDescription)"
@@ -1096,7 +1099,7 @@ struct FolderView: View {
                 displayName: displayName,
                 in: modelContext
             )
-            transientMessage = isPinned ? "Ajouté aux favoris." : "Retiré des favoris."
+            transientMessage = isPinned ? String(localized: "Ajouté aux favoris.") : String(localized: "Retiré des favoris.")
             hapticSuccessTrigger &+= 1
         } catch {
             transientMessage = "Favori impossible : \(error.localizedDescription)"
@@ -1113,11 +1116,11 @@ struct FolderView: View {
                 to: directory,
                 conflictPolicy: .keepBoth
             )
-            transientMessage = "Téléchargement ajouté à la file."
+            transientMessage = String(localized: "Téléchargement ajouté à la file.")
             selectedEntryIDs.removeAll()
             selectionMode = false
         } catch {
-            transientMessage = "Échec de téléchargement : \(error.localizedDescription)"
+            transientMessage = String(localized: "Échec de téléchargement : \(error.localizedDescription)")
             await LogService.shared.log(.error, category: "transfer", message: "Download batch impossible : \(error.localizedDescription)")
         }
     }
@@ -1282,7 +1285,7 @@ struct FolderView: View {
             }
         }
         if !permanent && trashedCount > 0 {
-            transientMessage = "\(trashedCount) élément\(trashedCount > 1 ? "s" : "") déplacé\(trashedCount > 1 ? "s" : "") à la corbeille."
+            transientMessage = String(localized: "\(trashedCount) élément(s) déplacé(s) à la corbeille.")
             hapticSuccessTrigger &+= 1
         } else if permanent {
             hapticWarningTrigger &+= 1

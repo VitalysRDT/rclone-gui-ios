@@ -315,7 +315,7 @@ struct ImportConfigView: View {
     /// unlocking UI as the dedicated Handoff → Recevoir button).
     private func ingestScannedQR(_ value: String) async {
         guard HandoffEnvelope.isPayload(value) else {
-            error = "Le QR scanné n'est pas un payload Handoff P2P."
+            error = String(localized: "Le QR scanné n'est pas un payload Handoff P2P.")
             return
         }
         do {
@@ -323,7 +323,7 @@ struct ImportConfigView: View {
             // For the import-from-settings path we still need the passphrase,
             // so emit the payload as if the user pasted it; the Handoff wizard
             // picks it up on its own sheet (we just surface an info message).
-            error = "Payload Handoff détecté. Va dans Réglages → Handoff P2P → Recevoir pour saisir la passphrase."
+            error = String(localized: "Payload Handoff détecté. Va dans Réglages → Handoff P2P → Recevoir pour saisir la passphrase.")
             _ = envelope
         } catch {
             self.error = "Payload Handoff invalide : \(error.localizedDescription)"

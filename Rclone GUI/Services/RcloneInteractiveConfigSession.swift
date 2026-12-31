@@ -101,7 +101,7 @@ final class RcloneInteractiveConfigSession {
 
     func submit(_ answer: String) async {
         guard let option = current, let savedState = state else {
-            appendError("Aucune question en attente.")
+            appendError(String(localized: "Aucune question en attente."))
             return
         }
 

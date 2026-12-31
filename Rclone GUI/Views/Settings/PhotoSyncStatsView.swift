@@ -77,17 +77,17 @@ struct PhotoSyncStatsView: View {
                         )
                         .foregroundStyle(.blue)
                         BarMark(
-                            x: .value("État", "Terminés"),
+                            x: .value("État", String(localized: "Terminés")),
                             y: .value("Count", summary.completedCount)
                         )
                         .foregroundStyle(.green)
                         BarMark(
-                            x: .value("État", "Échecs"),
+                            x: .value("État", String(localized: "Échecs")),
                             y: .value("Count", summary.failedCount)
                         )
                         .foregroundStyle(.red)
                         BarMark(
-                            x: .value("État", "Ignorés"),
+                            x: .value("État", String(localized: "Ignorés")),
                             y: .value("Count", summary.skippedCount)
                         )
                         .foregroundStyle(.gray)

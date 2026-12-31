@@ -138,7 +138,7 @@ struct SecuritySettingsView: View {
             await MainActor.run {
                 NotificationCenter.default.post(name: .rcloneConfigurationDidChange, object: nil)
             }
-            wipeSuccess = "Configuration effacée."
+            wipeSuccess = String(localized: "Configuration effacée.")
             wipeError = nil
         } catch {
             wipeError = error.localizedDescription

@@ -96,7 +96,7 @@ public final class OAuthBrokerService: NSObject {
             // controlled domain + the corresponding Associated Domains
             // entitlement. Not configured in P0.
             throw BrokerError.strategyNotConfigured(
-                "Universal Links requis pour ce backend (Drive/OneDrive). Utilise « Coller token » en attendant."
+                String(localized: "Universal Links requis pour ce backend (Drive/OneDrive). Utilise « Coller token » en attendant.")
             )
 
         case .manual:
@@ -104,7 +104,7 @@ public final class OAuthBrokerService: NSObject {
             // for manual strategy — it should accept a pasted JSON
             // token directly.
             throw BrokerError.strategyNotConfigured(
-                "Mode manuel : colle le token JSON obtenu via `rclone authorize \(config.backendName)` sur un poste avec un navigateur."
+                String(localized: "Mode manuel : colle le token JSON obtenu via `rclone authorize \(config.backendName)` sur un poste avec un navigateur.")
             )
         }
     }
@@ -196,7 +196,7 @@ public final class OAuthBrokerService: NSObject {
             self.activeSession = session
             if !session.start() {
                 self.activeSession = nil
-                continuation.resume(throwing: BrokerError.strategyNotConfigured("Impossible de démarrer ASWebAuthenticationSession"))
+                continuation.resume(throwing: BrokerError.strategyNotConfigured(String(localized: "Impossible de démarrer ASWebAuthenticationSession")))
             }
         }
 
@@ -263,7 +263,7 @@ public final class OAuthBrokerService: NSObject {
 
         let (data, response) = try await URLSession.shared.data(for: request)
         guard let http = response as? HTTPURLResponse else {
-            throw BrokerError.tokenExchangeFailed(0, "Réponse non-HTTP")
+            throw BrokerError.tokenExchangeFailed(0, String(localized: "Réponse non-HTTP"))
         }
         guard (200..<300).contains(http.statusCode) else {
             let body = String(data: data, encoding: .utf8) ?? "<binary>"

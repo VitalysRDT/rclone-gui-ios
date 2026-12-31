@@ -83,7 +83,7 @@ public struct ListRemotesIntent: AppIntent {
     public func perform() async throws -> some IntentResult & ReturnsValue<[String]> & ProvidesDialog {
         let names = try await RemoteService.shared.listRemoteNames()
         let summary = names.isEmpty
-            ? "Aucun remote n'est configuré."
+            ? String(localized: "Aucun remote n'est configuré.")
             : "\(names.count) remote(s) : \(names.joined(separator: ", "))"
         return .result(value: names, dialog: IntentDialog(stringLiteral: summary))
     }

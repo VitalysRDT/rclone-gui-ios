@@ -49,9 +49,9 @@ struct ICloudWizardFieldTests {
 
     @Test("Labels iCloud : la vraie valeur attendue est nommée")
     func icloudFieldLabels() {
-        #expect(BackendOverrides.fieldLabel(backend: "iclouddrive", field: "apple_id") == "Email Apple ID")
-        #expect(BackendOverrides.fieldLabel(backend: "iclouddrive", field: "password") == "Mot de passe Apple ID (habituel)")
-        #expect(BackendOverrides.fieldLabel(backend: "iclouddrive", field: "service") == "Service iCloud (Drive ou Photos)")
+        #expect(BackendOverrides.fieldLabel(backend: "iclouddrive", field: "apple_id") == String(localized: "Email Apple ID"))
+        #expect(BackendOverrides.fieldLabel(backend: "iclouddrive", field: "password") == String(localized: "Mot de passe Apple ID (habituel)"))
+        #expect(BackendOverrides.fieldLabel(backend: "iclouddrive", field: "service") == String(localized: "Service iCloud (Drive ou Photos)"))
     }
 
     @Test("Pas d'override de label pour les autres backends/champs")
