@@ -150,7 +150,7 @@ struct ImportConfigView: View {
                     guard let url = urls.first else { return }
                     Task { await load(url) }
                 case .failure(let err):
-                    error = "Échec de l'import : \(err.localizedDescription)"
+                    error = String(localized: "Échec de l'import : \(err.localizedDescription)")
                 }
             }
             #if os(iOS)
@@ -326,7 +326,7 @@ struct ImportConfigView: View {
             error = String(localized: "Payload Handoff détecté. Va dans Réglages → Handoff P2P → Recevoir pour saisir la passphrase.")
             _ = envelope
         } catch {
-            self.error = "Payload Handoff invalide : \(error.localizedDescription)"
+            self.error = String(localized: "Payload Handoff invalide : \(error.localizedDescription)")
         }
     }
 }

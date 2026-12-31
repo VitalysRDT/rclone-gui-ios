@@ -181,7 +181,7 @@ struct GhostVaultSettingsView: View {
             try await GhostVaultService.shared.delete(descriptor: descriptor)
             toast = AppToast(title: String(localized: "Vault supprimé"), severity: .success)
         } catch {
-            toast = AppToast(title: "Erreur", message: error.localizedDescription, severity: .error)
+            toast = AppToast(title: String(localized: "Erreur"), message: error.localizedDescription, severity: .error)
         }
     }
 }

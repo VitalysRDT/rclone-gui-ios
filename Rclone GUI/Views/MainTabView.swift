@@ -84,7 +84,7 @@ struct MainTabView: View {
     var body: some View {
         rootContent
             .environmentObject(audioPlayer)
-            #if os(macOS)
+            #if !os(iOS)
             .safeAreaInset(edge: .bottom) {
                 AudioMiniBar().environmentObject(audioPlayer)
             }
@@ -133,9 +133,11 @@ struct MainTabView: View {
         }
         // System accessory rather than a bottom inset: an inset covers the
         // vertical tab bar on iPhone Duo and isn't seen by pushed views.
+        #if os(iOS)
         .tabViewBottomAccessory(isEnabled: audioPlayer.isActive) {
             AudioMiniBar().environmentObject(audioPlayer)
         }
+        #endif
         .onReceive(NotificationCenter.default.publisher(for: .rgOpenRemote)) { handleOpenRemote($0) }
         #if DEBUG
         // Debug-only deep link used by the App Store screenshot pipeline to land

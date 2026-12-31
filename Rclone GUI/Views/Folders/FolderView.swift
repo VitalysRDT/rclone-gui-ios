@@ -1102,7 +1102,7 @@ struct FolderView: View {
             transientMessage = isPinned ? String(localized: "Ajouté aux favoris.") : String(localized: "Retiré des favoris.")
             hapticSuccessTrigger &+= 1
         } catch {
-            transientMessage = "Favori impossible : \(error.localizedDescription)"
+            transientMessage = String(localized: "Favori impossible : \(error.localizedDescription)")
             hapticWarningTrigger &+= 1
         }
     }

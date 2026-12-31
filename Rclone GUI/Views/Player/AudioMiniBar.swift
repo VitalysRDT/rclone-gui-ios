@@ -119,7 +119,7 @@ struct AudioMiniBar: View {
                 .padding(.horizontal, 12)
                 .padding(.vertical, 6)
             }
-            #if os(macOS)
+            #if !os(iOS)
             .background(.bar)
             .overlay(alignment: .top) { Divider() }
             #endif

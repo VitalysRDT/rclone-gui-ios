@@ -67,12 +67,12 @@ struct PhotoSyncStatsView: View {
                 Section {
                     Chart {
                         BarMark(
-                            x: .value("État", "Attente"),
+                            x: .value("État", String(localized: "Attente")),
                             y: .value("Count", summary.pendingCount)
                         )
                         .foregroundStyle(.orange)
                         BarMark(
-                            x: .value("État", "En cours"),
+                            x: .value("État", String(localized: "En cours")),
                             y: .value("Count", summary.activeCount)
                         )
                         .foregroundStyle(.blue)

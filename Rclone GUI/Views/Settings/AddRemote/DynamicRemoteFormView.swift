@@ -303,7 +303,7 @@ private struct RemoteRefPickerRow: View {
                 .font(.caption)
                 .foregroundStyle(.secondary)
             if let validationError {
-                Label(validationError.errorDescription ?? "Erreur",
+                Label(validationError.errorDescription ?? String(localized: "Erreur"),
                       systemImage: "exclamationmark.triangle.fill")
                     .font(.caption2).foregroundStyle(.red)
             } else {
@@ -367,7 +367,7 @@ private struct UpstreamsBuilderRow: View {
             .buttonStyle(.bordered)
             .controlSize(.small)
             if let validationError {
-                Label(validationError.errorDescription ?? "Erreur",
+                Label(validationError.errorDescription ?? String(localized: "Erreur"),
                       systemImage: "exclamationmark.triangle.fill")
                     .font(.caption2).foregroundStyle(.red)
             } else {

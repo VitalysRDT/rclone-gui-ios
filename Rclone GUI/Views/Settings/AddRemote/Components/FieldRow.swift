@@ -167,7 +167,7 @@ struct FieldRow: View {
     @ViewBuilder
     private var footer: some View {
         if let error = validationError {
-            Label(error.errorDescription ?? "Erreur", systemImage: "exclamationmark.triangle.fill")
+            Label(error.errorDescription ?? String(localized: "Erreur"), systemImage: "exclamationmark.triangle.fill")
                 .font(.caption2)
                 .foregroundStyle(.red)
         } else if let hint = spec.validationHint {

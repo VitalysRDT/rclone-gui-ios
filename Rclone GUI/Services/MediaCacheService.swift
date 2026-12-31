@@ -220,7 +220,7 @@ public actor MediaCacheService {
                 throw RcloneError.rcloneError(
                     code: -1,
                     method: "operations/copyfile",
-                    message: info.error ?? "Échec téléchargement pour lecture"
+                    message: info.error ?? String(localized: "Échec téléchargement pour lecture")
                 )
             }
         }

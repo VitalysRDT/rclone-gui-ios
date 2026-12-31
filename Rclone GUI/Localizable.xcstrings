@@ -97408,6 +97408,46 @@
           }
         }
       }
+    },
+    "Favori impossible : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to update favorites: %@"
+          }
+        }
+      }
+    },
+    "Payload Handoff invalide : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid Handoff payload: %@"
+          }
+        }
+      }
+    },
+    "Échec téléchargement pour lecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download for playback failed"
+          }
+        }
+      }
+    },
+    "Le scan caméra n'est disponible que sur iOS. Sur Mac, colle le payload ou choisis un fichier .rclonebackup." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera scanning is only available on iOS. On Mac, paste the payload or choose a .rclonebackup file."
+          }
+        }
+      }
     }
   },
   "version" : "1.3"
