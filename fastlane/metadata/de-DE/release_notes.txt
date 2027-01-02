@@ -1,5 +1,5 @@
-Neu in Version 2.1.2:
-- Benutzerdefinierte CDN-Domains: Entfernen Sie optional ein Pfadpräfix, etwa den von Qiniu Kodo oder anderen S3-kompatiblen Speichern zurückgegebenen Bucket-Namen.
-- PhotoSync abbrechen: Stoppen Sie die Synchronisierung, leeren Sie den lokalen Index und die Warteschlange und ändern Sie anschließend Alben oder Zielordner. Bereits hochgeladene Dateien bleiben im Remote-Speicher.
-- PhotoSync-Alben auf dem Mac: Die Auswahl wird sofort aktualisiert und nur Fotos aus den gewählten Alben werden indexiert und synchronisiert.
-- Zuverlässigere PhotoSync-Pause: Sie unterbricht den laufenden Fotos-Export und rclone-Batch, ohne andere Übertragungen zu pausieren.
+Neu in Version 2.1.3
+
+• Kopieren Sie eine Datei per URL in einen Cloud-Ordner. Öffnen Sie den Zielordner, fügen Sie einen direkten Downloadlink ein und ändern Sie bei Bedarf den Dateinamen. Unter „Übertragungen“ können Sie den Fortschritt verfolgen.
+• Die Anmeldung bei pCloud wurde korrigiert. Wählen Sie die Region Ihres Kontos (Europa oder USA) und fügen Sie den Autorisierungscode von pCloud oder Ihr rclone-Token im JSON-Format ein.
+• Ein Fehler wurde behoben, durch den sich manche Ordner nicht umbenennen oder verschieben ließen.
