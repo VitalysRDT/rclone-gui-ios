@@ -1,5 +1,5 @@
-Nouveautés de la version 2.1.2 :
-- Domaines CDN personnalisés : retirez facultativement un préfixe de chemin, comme le nom du bucket renvoyé par Qiniu Kodo ou un stockage compatible S3.
-- Annulation PhotoSync : arrêtez la synchro, videz son index et sa file locale, puis changez les albums ou le dossier de destination. Les fichiers déjà envoyés restent sur le remote.
-- Albums PhotoSync sur Mac : la sélection se met à jour immédiatement et seules les photos des albums choisis sont indexées et synchronisées.
-- Pause PhotoSync fiabilisée : elle interrompt l’export Photos et le lot rclone en cours sans mettre en pause vos autres transferts.
+Nouveautés de la version 2.1.3
+
+• Copiez un fichier dans un dossier cloud à partir d’une URL. Ouvrez le dossier de destination, collez un lien de téléchargement direct et modifiez le nom du fichier si besoin. Vous pouvez suivre la copie dans Transferts.
+• La connexion à pCloud a été corrigée. Choisissez la région de votre compte (Europe ou États-Unis), puis collez le code d’autorisation affiché par pCloud ou le jeton JSON de rclone.
+• Nous avons corrigé une erreur qui empêchait de renommer ou de déplacer certains dossiers.

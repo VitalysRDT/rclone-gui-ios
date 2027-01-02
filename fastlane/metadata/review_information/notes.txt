@@ -1,14 +1,20 @@
-Rclone GUI is an iOS client for the open-source rclone project (https://rclone.org). It manages personal cloud storage accounts that the user configures themselves. The app has no backend server, no third-party SDK, no analytics, and no account system.
+Rclone GUI 2.1.3 (146) is a file manager for iOS and macOS that runs rclone on the device. It does not require a Rclone GUI account. Users connect storage services they control.
 
-HOW TO TEST
-1. Launch the app.
-2. Go to the "Connexions" / "Remotes" tab and tap "+" to start the wizard.
-3. Pick "S3" (or any backend you have credentials for). Enter the credentials supplied below.
-4. Browse files via the "Fichiers" / "Files" tab. Tap any file to preview / stream.
-5. From the iOS Files app, the same remotes appear under "Rclone GUI" — open a file directly from there.
+Testing without a cloud account
 
-NOTES FOR APP REVIEW
-- Guideline 2.5.4 (background audio): This build does NOT declare the "audio" UIBackgroundMode. The app's UIBackgroundModes contains only "remote-notification", "fetch" and "processing" — there is no "audio" entry. The app does not require persistent background audio; the previous build that included "audio" has been corrected in this build. Please verify the Info.plist UIBackgroundModes key.
-- The localhost HTTP server (127.0.0.1) declared in NSLocalNetworkUsageDescription is used solely to feed AVPlayer with decrypted bytes from rclone crypt streams. No traffic leaves the device.
-- The app uses only open-source standard cryptography (rclone crypt = NaCl secretbox / XSalsa20-Poly1305, AES-256-GCM in TLS). ITSAppUsesNonExemptEncryption is therefore set to false under the standard-encryption exemption.
-- No content is hosted by the developer; the app browses cloud accounts that the user owns.
+1. On a clean test installation, save the following two lines as a plain text file named rclone.conf. Importing a configuration replaces any previous configuration.
+
+[Review]
+type = memory
+
+2. In Settings, choose “Import an rclone.conf”, then “From Files” and select the file. The Review remote stores test files only in memory. Keep the app open during this test.
+3. In Files, open Review. From the folder actions menu, create a folder named sample and open it. On iOS you can also use the + button.
+4. Choose “Import from URL” in the same menu. Paste the following direct link to a small public text file on the app’s website.
+
+https://rclone.rougetet.com/robots.txt
+
+5. Keep the suggested file name or rename it and choose Import. Check the destination folder for the file. The Transfers tab shows the result. Importing the same name again should leave the existing file intact.
+
+To inspect the pCloud fix, go to Settings, choose “Add a remote”, enter a name, select pCloud and proceed to Authentication. The region selector and the authorization code field are visible without signing in. Completing pCloud authentication requires the reviewer’s own pCloud account. The test above requires no third-party credentials.
+
+On iOS, background audio supports user-initiated media playback. To try it, upload an audio file you own to the sample folder, play it and lock the screen. The app provides playback controls on the Lock Screen.
