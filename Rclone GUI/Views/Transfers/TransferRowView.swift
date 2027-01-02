@@ -153,6 +153,8 @@ struct TransferRowView: View {
 
     private var transportBadgeTitle: String {
         switch transfer.sourceKind {
+        case .webURL:
+            return "URL"
         case .photoLibrary:
             return "PHOTOSYNC"
         case .fileProvider:
@@ -175,7 +177,7 @@ struct TransferRowView: View {
             return RG.photoSync.accent
         case .fileProvider:
             return .blue
-        case .localFile, .localFolder:
+        case .webURL, .localFile, .localFolder:
             return .indigo
         case .remote:
             return .secondary
@@ -183,6 +185,7 @@ struct TransferRowView: View {
     }
 
     private var kindIcon: String {
+        if transfer.sourceKind == .webURL { return "link.circle.fill" }
         if transfer.sourceKind == .photoLibrary {
             return "photo.on.rectangle.angled"
         }
@@ -336,6 +339,8 @@ struct TransferRowView: View {
 
     private var sourceLabel: String {
         switch transfer.sourceKind {
+        case .webURL:
+            return "URL"
         case .remote:
             return String(localized: "remote")
         case .localFile:

@@ -32,12 +32,16 @@ struct OAuthView: View {
     var body: some View {
         Form {
             if let backend = state.selectedBackend, let config = backend.oauthConfig {
-                heroSection(for: backend, config: config)
-                tutorialSection(config: config)
-                if let setupURL = config.setupURL {
-                    linkSection(url: setupURL, label: linkLabel(for: backend))
+                if backend.name == "pcloud" {
+                    PCloudAuthorization(state: state, config: config)
+                } else {
+                    heroSection(for: backend, config: config)
+                    tutorialSection(config: config)
+                    if let setupURL = config.setupURL {
+                        linkSection(url: setupURL, label: linkLabel(for: backend))
+                    }
+                    pasteSection(config: config)
                 }
-                pasteSection(config: config)
                 if let validationError {
                     Section {
                         Label(validationError, systemImage: "exclamationmark.triangle.fill")
@@ -62,7 +66,7 @@ struct OAuthView: View {
         }
         .onAppear {
             // Pre-populate from any earlier paste in this wizard session.
-            if let backend = state.selectedBackend, let config = backend.oauthConfig {
+            if let backend = state.selectedBackend, backend.name != "pcloud", let config = backend.oauthConfig {
                 pastedValue = state.fieldValues[config.tokenFieldName] ?? ""
             }
         }

@@ -225,6 +225,7 @@ final class WizardState {
     /// to step 2 (or when the backend selection changes).
     func initializeFormValues() {
         guard let backend = selectedBackend else { return }
+        oauthCompleted = !backend.requiresOAuth
         var values: [String: String] = [:]
         for field in backend.formFields where !field.defaultStr.isEmpty {
             values[field.name] = field.defaultStr

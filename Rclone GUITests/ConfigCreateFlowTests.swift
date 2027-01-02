@@ -104,6 +104,19 @@ private func makeFlow(_ rpc: ScriptedRPC) -> ConfigCreateFlow {
 @Suite("ConfigCreateFlow state machine")
 @MainActor
 struct ConfigCreateFlowTests {
+    @Test("pCloud keeps the token provided by the wizard without a second browser flow")
+    func pcloudKeepsExchangedToken() async throws {
+        let rpc = ScriptedRPC(script: [questionResponse("config_refresh_token", state: "refresh"), doneResponse])
+        try await makeFlow(rpc).run(name: "cloud", type: "pcloud",
+                                    parameters: ["token": #"{"access_token":"demo"}"#], obscure: false) { _, _ in
+            Issue.record("Unexpected prompt")
+            return nil
+        }
+        let calls = await rpc.calls
+        #expect(calls.count == 2)
+        #expect(calls.last?.input.opt?.result == "false")
+    }
+
 
     @Test("Backend sans question : un seul config/create, pas de prompt")
     func completesInOneCall() async throws {

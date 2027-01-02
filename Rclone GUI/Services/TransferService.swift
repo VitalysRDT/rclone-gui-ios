@@ -79,6 +79,17 @@ public actor TransferService {
         )
     }
 
+    func copyURLAsync(source: String, remote: String, path: String) async throws -> Int {
+        struct Input: Encodable, Sendable {
+            let url: String
+            let fs: String
+            let remote: String
+        }
+        return try await jobIDFromRPC(
+            method: "bridge/copyurl", input: Input(url: source, fs: "\(remote):", remote: path)
+        )
+    }
+
     /// Move a file (server-side when supported, fallback to copy+delete).
     public func moveFileAsync(
         srcFs: String,

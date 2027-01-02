@@ -79,6 +79,17 @@ struct ChangelogView: View {
     // Historique aligné sur rclone.rougetet.com (le plus récent en premier).
     private static let releases: [Release] = [
         Release(
+            version: "2.1.3", dateFR: "Janvier 2027", dateEN: "January 2027",
+            itemsFR: [
+                "Dans un dossier, choisis « Importer depuis une URL » pour copier un fichier depuis un lien direct. Tu peux le renommer et suivre la copie dans Transferts.",
+                "Pour connecter pCloud, choisis la région du compte et colle le code affiché par pCloud ou le jeton JSON de rclone.",
+            ],
+            itemsEN: [
+                "Choose “Import from URL” in a folder to copy a file from a direct link. You can rename it and follow its progress in Transfers.",
+                "To connect pCloud, choose your account region and paste the code shown by pCloud or your rclone JSON token.",
+            ]
+        ),
+        Release(
             version: "2.1.2", dateFR: "Août 2026", dateEN: "August 2026",
             itemsFR: [
                 "Domaines CDN personnalisés : un préfixe de chemin facultatif permet de retirer le nom du bucket renvoyé par Qiniu Kodo et d’autres stockages compatibles S3.",

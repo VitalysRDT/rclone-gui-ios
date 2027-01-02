@@ -1,6 +1,406 @@
 {
   "sourceLanguage" : "fr",
   "strings" : {
+    "Copie impossible. Vérifie le lien direct et les droits d’écriture du dossier." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy failed. Check the direct link and your write access to the folder."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie impossible. Vérifie le lien direct et les droits d’écriture du dossier."
+          }
+        }
+      }
+    },
+    "Impossible de vérifier le dossier de destination." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t check the destination folder."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de vérifier le dossier de destination."
+          }
+        }
+      }
+    },
+    "Ce nom existe déjà dans le dossier. Choisis un autre nom." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "That name is already in use in this folder. Choose another name."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce nom existe déjà dans le dossier. Choisis un autre nom."
+          }
+        }
+      }
+    },
+    "Un transfert vers ce fichier est déjà en attente ou en cours." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A transfer to this file is already queued or running."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un transfert vers ce fichier est déjà en attente ou en cours."
+          }
+        }
+      }
+    },
+    "Lien indisponible. Relance la copie depuis le dossier." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link unavailable. Start the copy again from the folder."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien indisponible. Relance la copie depuis le dossier."
+          }
+        }
+      }
+    },
+    "Copie ajoutée à la file. Suis sa progression dans Transferts." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy queued. Follow its progress in Transfers."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie ajoutée à la file. Suis sa progression dans Transferts."
+          }
+        }
+      }
+    },
+    "Importer depuis une URL" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import from URL"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importer depuis une URL"
+          }
+        }
+      }
+    },
+    "Crée un dossier ou importe des fichiers, des photos ou un lien direct" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create a folder or import files, photos, or a direct link"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crée un dossier ou importe des fichiers, des photos ou un lien direct"
+          }
+        }
+      }
+    },
+    "L’import remplace la configuration actuelle. Pour iCloud Drive, choisis « Depuis Fichiers ». Pour copier un fichier depuis une URL, ouvre le dossier de destination puis le menu Actions." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importing replaces your current configuration. For iCloud Drive, choose “From Files”. To copy a file from a URL, open the destination folder and use the Actions menu."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’import remplace la configuration actuelle. Pour iCloud Drive, choisis « Depuis Fichiers ». Pour copier un fichier depuis une URL, ouvre le dossier de destination puis le menu Actions."
+          }
+        }
+      }
+    },
+    "Choisis la région où pCloud stocke tes données. Autorise rclone dans le navigateur puis colle ici le code affiché. Tu peux aussi coller le JSON obtenu avec rclone authorize pcloud." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select the region where pCloud stores your data. Authorize rclone in your browser, then paste the code shown there. You can also paste the JSON from rclone authorize pcloud."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisis la région où pCloud stocke tes données. Autorise rclone dans le navigateur puis colle ici le code affiché. Tu peux aussi coller le JSON obtenu avec rclone authorize pcloud."
+          }
+        }
+      }
+    },
+    "Vérifie la région du compte et demande un nouveau code pCloud." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your account region and request a new pCloud code."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifie la région du compte et demande un nouveau code pCloud."
+          }
+        }
+      }
+    },
+    "Valider le code" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verify code"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valider le code"
+          }
+        }
+      }
+    },
+    "Région du compte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account region"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Région du compte"
+          }
+        }
+      }
+    },
+    "États-Unis" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "United States"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "États-Unis"
+          }
+        }
+      }
+    },
+    "Europe" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europe"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Europe"
+          }
+        }
+      }
+    },
+    "pCloud" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pCloud"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pCloud"
+          }
+        }
+      }
+    },
+    "Autoriser rclone sur pCloud" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Authorize rclone on pCloud"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriser rclone sur pCloud"
+          }
+        }
+      }
+    },
+    "Code d’autorisation pCloud" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "pCloud authorization code"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code d’autorisation pCloud"
+          }
+        }
+      }
+    },
+    "Saisis une URL HTTP ou HTTPS sans identifiants." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter an HTTP or HTTPS URL without a username or password."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisis une URL HTTP ou HTTPS sans identifiants."
+          }
+        }
+      }
+    },
+    "Lien direct" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direct link"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien direct"
+          }
+        }
+      }
+    },
+    "Utilise un lien qui renvoie le fichier sans connexion. Les données passent par cet appareil. Garde l’app ouverte pendant le transfert." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use a direct file link that works without signing in. Data passes through this device. Keep the app open during the transfer."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilise un lien qui renvoie le fichier sans connexion. Les données passent par cet appareil. Garde l’app ouverte pendant le transfert."
+          }
+        }
+      }
+    },
+    "Nom du fichier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File name"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nom du fichier"
+          }
+        }
+      }
+    },
+    "Saisis un nom de fichier simple, sans chemin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a file name without a folder path."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisis un nom de fichier simple, sans chemin."
+          }
+        }
+      }
+    },
+    "La copie s’arrête si un fichier du même nom existe déjà." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The copy stops if a file with that name already exists."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La copie s’arrête si un fichier du même nom existe déjà."
+          }
+        }
+      }
+    },
+    "https://…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://…"
+          }
+        }
+      }
+    },
     "" : {
       "localizations" : {
         "de" : {

@@ -61,18 +61,13 @@ struct ImportConfigView: View {
                                 .contentShape(Rectangle())
                             }
                             .buttonStyle(.plain)
-                            rowDivider
-                            importSourceRow(
-                                icon: "globe",
-                                tint: .indigo,
-                                title: "URL / iCloud",
-                                subtitle: "Bientôt",
-                                disabled: true
-                            )
                         }
                         .padding(.vertical, 4)
                         .padding(.horizontal, 12)
                         .background(Color.rgGroupedRowBackground, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                        Text("L’import remplace la configuration actuelle. Pour iCloud Drive, choisis « Depuis Fichiers ». Pour copier un fichier depuis une URL, ouvre le dossier de destination puis le menu Actions.")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
                         Text("Le fichier sera chiffré et stocké localement. Tes clés ne quittent jamais ton appareil.")
                             .font(.footnote)
                             .foregroundStyle(.secondary)

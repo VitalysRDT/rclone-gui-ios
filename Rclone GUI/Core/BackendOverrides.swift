@@ -542,17 +542,11 @@ enum BackendOverrides {
             defaultScopes: [],
             strategy: .manual,
             usePKCE: false,
-            setupURL: URL(string: "https://my.pcloud.com/oauth2/authorize?client_id=DnONSzyJXpm&response_type=token&redirect_uri=https://my.pcloud.com"),
-            setupSteps: [
-                "Ouvre l'URL d'autorisation pCloud (lien ci-dessous).",
-                "Connecte-toi à ton compte pCloud.",
-                "Accepte l'accès rclone.",
-                "L'URL de retour contient `access_token=...` dans la query string.",
-                "Copie cette valeur (sans le préfixe access_token=) et colle-la ci-dessous."
-            ],
-            tokenLabel: "Access token pCloud",
-            tokenFieldName: "access_token",
-            tokenHint: "Long alphanumérique extrait de l'URL de retour."
+            setupURL: URL(string: "https://my.pcloud.com/oauth2/authorize?client_id=DnONSzyJXpm&response_type=code"),
+            setupSteps: [],
+            tokenLabel: "Code d’autorisation pCloud",
+            tokenFieldName: "token",
+            tokenHint: nil
         ),
 
         // ───────── Yandex / Mail.ru ─────────

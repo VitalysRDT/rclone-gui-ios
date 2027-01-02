@@ -189,6 +189,12 @@ func Finalize() {
 // (use "{}" for no parameters). Status follows HTTP-style codes:
 // 200..<300 = success, anything else = error.
 func RPC(method, inputJSON string) *RPCResult {
+	switch method {
+	case "bridge/pcloud-exchange":
+		return pcloudExchange(inputJSON, nil)
+	case "bridge/copyurl":
+		return startURLCopy(inputJSON)
+	}
 	out, status := librclone.RPC(method, inputJSON)
 	return &RPCResult{Output: out, Status: status}
 }
