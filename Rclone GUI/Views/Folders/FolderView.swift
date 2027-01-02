@@ -42,6 +42,7 @@ struct FolderView: View {
     @State private var pendingDownloadEntries: [RemoteEntryDTO] = []
     @State private var showingDestinationPicker = false
     @State private var showingFileImporter = false
+    @State private var showingURLImport = false
     @State private var showingPhotoPicker = false
     @State private var showingNewFolderAlert = false
     @State private var newFolderName = ""
@@ -280,6 +281,17 @@ struct FolderView: View {
             .onChange(of: query) { _, _ in recomputeDisplayed() }
             .onChange(of: sortMode) { _, _ in recomputeDisplayed() }
             .onChange(of: sortDescending) { _, _ in recomputeDisplayed() }
+            .sheet(isPresented: $showingURLImport) {
+                URLImportSheet(remote: remote, folder: path, existingNames: Set(entries.map(\.name))) {
+                    transientMessage = String(localized: "Copie ajoutée à la file. Suis sa progression dans Transferts.")
+                }
+            }
+            .onReceive(NotificationCenter.default.publisher(for: .urlImportCompleted)) { note in
+                guard let transfer = note.object as? Transfer, transfer.destinationRemote == remote,
+                      (transfer.destinationPath as NSString).deletingLastPathComponent == path.trimmingCharacters(in: CharacterSet(charactersIn: "/"))
+                else { return }
+                Task { await load(forceFresh: true) }
+            }
             .sheet(item: $renameTarget) { entry in
                 RenameSheetView(
                     entry: entry,
@@ -857,6 +869,12 @@ struct FolderView: View {
         .accessibilityLabel("Options de tri")
     }
 
+    private var importURLButton: some View {
+        Button { showingURLImport = true } label: {
+            Label("Importer depuis une URL", systemImage: "link")
+        }
+    }
+
     private var actionsMenu: some View {
         Menu {
             if selectionMode {
@@ -956,6 +974,8 @@ struct FolderView: View {
                 Label("Uploader depuis Photos", systemImage: "photo.on.rectangle")
             }
 
+            importURLButton
+
             Divider()
             sortMenu
         } label: {
@@ -985,6 +1005,8 @@ struct FolderView: View {
             } label: {
                 Label("Uploader depuis Photos", systemImage: "photo.on.rectangle")
             }
+
+            importURLButton
         } label: {
             Image(systemName: "plus")
                 .font(.system(size: 26, weight: .semibold))
@@ -994,7 +1016,7 @@ struct FolderView: View {
                 .shadow(color: .black.opacity(0.2), radius: 8, y: 4)
         }
         .accessibilityLabel("Ajouter ou uploader")
-        .accessibilityHint("Crée un dossier ou choisis des fichiers et photos à envoyer")
+        .accessibilityHint("Crée un dossier ou importe des fichiers, des photos ou un lien direct")
     }
     #endif
 

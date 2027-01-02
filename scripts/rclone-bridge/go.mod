@@ -5,6 +5,7 @@ go 1.25.0
 require (
 	github.com/rclone/rclone v1.74.3
 	golang.org/x/mobile v0.0.0-20260312152759-81488f6aeb60
+	golang.org/x/oauth2 v0.36.0
 )
 
 require (
@@ -206,7 +207,6 @@ require (
 	golang.org/x/image v0.41.0 // indirect
 	golang.org/x/mod v0.35.0 // indirect
 	golang.org/x/net v0.55.0 // indirect
-	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.20.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/term v0.43.0 // indirect

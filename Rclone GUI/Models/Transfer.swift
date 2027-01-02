@@ -34,6 +34,7 @@ public enum TransferSourceKind: String, Codable, Sendable, CaseIterable {
     case localFolder
     case photoLibrary
     case fileProvider
+    case webURL
 }
 
 @Model
@@ -96,6 +97,8 @@ public final class Transfer {
 
     public var sourceRemote: String?
     public var sourcePath: String
+    /// The link may contain a signed query. Keep it out of display paths and logs.
+    public var sealedSourceURL: Data?
 
     public var destinationRemote: String?
     public var destinationPath: String

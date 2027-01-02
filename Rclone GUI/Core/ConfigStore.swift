@@ -36,6 +36,18 @@ public actor ConfigStore {
         return try ChaChaPoly.open(box, using: key)
     }
 
+    func sealTransferURL(_ url: URL, id: String) throws -> Data {
+        try ChaChaPoly.seal(Data(url.absoluteString.utf8), using: loadOrCreateMasterKey(),
+                            authenticating: Data("copyurl:\(id)".utf8)).combined
+    }
+
+    func openTransferURL(_ data: Data, id: String) throws -> String {
+        let box = try ChaChaPoly.SealedBox(combined: data)
+        let clear = try ChaChaPoly.open(box, using: loadOrCreateMasterKey(),
+                                       authenticating: Data("copyurl:\(id)".utf8))
+        return String(decoding: clear, as: UTF8.self)
+    }
+
     /// Encrypt and save the rclone.conf bytes.
     public func save(_ rcloneConf: Data) async throws {
         let key = try loadOrCreateMasterKey()

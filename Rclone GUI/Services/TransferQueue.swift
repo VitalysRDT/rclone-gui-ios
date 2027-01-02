@@ -420,6 +420,27 @@ public final class TransferQueue {
         }
     }
 
+    func enqueueURL(_ request: URLImport, remote: String, folder: String) async throws {
+        guard let modelContext else { throw CocoaError(.fileWriteUnknown) }
+        let destination = joinedRemotePath(folder, request.filename)
+        let transfer = Transfer(kind: .upload, sourcePath: request.filename,
+                                destinationRemote: remote, destinationPath: destination,
+                                displayName: request.filename, sourceKind: .webURL, status: .enqueued)
+        transfer.sealedSourceURL = try await ConfigStore.shared.sealTransferURL(request.source, id: transfer.id)
+        var pending = FetchDescriptor<Transfer>(predicate: #Predicate {
+            $0.destinationRemote == remote && $0.destinationPath == destination &&
+            $0.statusRaw != "failed" && $0.statusRaw != "completed"
+        })
+        pending.fetchLimit = 1
+        guard try modelContext.fetch(pending).isEmpty else { throw URLImportError.duplicate }
+        modelContext.insert(transfer)
+        do { try modelContext.save() } catch {
+            modelContext.delete(transfer)
+            throw error
+        }
+        scheduleNext()
+    }
+
     public func enqueueUpload(
         local: URL,
         remote: String,
@@ -925,6 +946,14 @@ public final class TransferQueue {
             guard let remote = t.destinationRemote else {
                 throw TransferQueueError.cannotRetry("Remote destination manquant.")
             }
+            if t.sourceKind == .webURL {
+                guard let sealed = t.sealedSourceURL else { throw URLImportError.missingLink }
+                let link = try await ConfigStore.shared.openTransferURL(sealed, id: t.id)
+                guard t.status == .running else { throw CancellationError() }
+                return try await TransferService.shared.copyURLAsync(
+                    source: link, remote: remote, path: t.destinationPath
+                )
+            }
             let localURL = URL(fileURLWithPath: t.sourcePath)
             let isFolder = t.sourceKind == .localFolder
                 || (t.isDirectoryTransfer ?? false)
@@ -1118,12 +1147,15 @@ public final class TransferQueue {
         Task { @MainActor in
             do {
                 let jobID = try await relaunch(transfer)
-                guard let t = fetchTransfer(id: id), t.status == .running else { return }
+                guard let t = fetchTransfer(id: id), t.status == .running else {
+                    try? await TransferService.shared.stopJob(jobID: jobID)
+                    return
+                }
                 t.jobID = jobID
                 try? modelContext?.save()
                 startPolling(t)
             } catch {
-                if let t = fetchTransfer(id: id) {
+                if let t = fetchTransfer(id: id), t.status == .running {
                     if autoPauseInsteadOfFail(t) {
                         // Le dispatch a échoué parce que le réseau est tombé
                         // entre la réservation du slot et la RPC : pause auto,
@@ -1527,6 +1559,19 @@ public final class TransferQueue {
     /// be retried automatically — uploads need the original local file (often
     /// deleted by then), and deletes don't carry the isDirectory hint.
     public func retry(_ transfer: Transfer) async throws {
+        if transfer.sourceKind == .webURL {
+            guard transfer.status == .failed, transfer.sealedSourceURL != nil else {
+                throw URLImportError.missingLink
+            }
+            transfer.jobID = nil
+            transfer.lastError = nil
+            transfer.finishedAt = nil
+            transfer.bytesTransferred = 0
+            transfer.status = .enqueued
+            try modelContext?.save()
+            scheduleNext()
+            return
+        }
         switch transfer.kind {
         case .download:
             guard let srcRemote = transfer.sourceRemote, !transfer.destinationPath.isEmpty else {
@@ -1923,7 +1968,7 @@ public final class TransferQueue {
             do {
                 let status = try await TransferService.shared.jobStatus(jobID: jobID)
                 let transfer = self.fetchTransfer(id: transferID)
-                guard let transfer else {
+                guard !Task.isCancelled, let transfer, transfer.jobID == jobID else {
                     break
                 }
                 // Log debug toutes les 30 s (pas 5 s) pour éviter de marteler
@@ -1944,6 +1989,10 @@ public final class TransferQueue {
                     if status.success {
                         transfer.bytesTransferred = max(transfer.bytesTransferred, transfer.bytesTotal)
                         transfer.status = .completed
+                        if transfer.sourceKind == .webURL {
+                            transfer.sealedSourceURL = nil
+                            NotificationCenter.default.post(name: .urlImportCompleted, object: transfer)
+                        }
                         updateBatch(transfer.batchID, completedDelta: 1, failedDelta: 0)
                         if transfer.sourceKind == .photoLibrary {
                             PhotoSyncService.shared.transferDidFinish(
@@ -2008,7 +2057,8 @@ public final class TransferQueue {
                         break
                     } else {
                         transfer.status = .failed
-                        transfer.lastError = status.error ?? "Échec inconnu"
+                        transfer.lastError = transfer.sourceKind == .webURL
+                            ? URLImport.failureMessage(status.error) : (status.error ?? "Échec inconnu")
                         updateBatch(transfer.batchID, completedDelta: 0, failedDelta: 1)
                         if transfer.sourceKind == .photoLibrary {
                             PhotoSyncService.shared.transferDidFinish(

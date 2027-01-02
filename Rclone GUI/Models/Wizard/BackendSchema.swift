@@ -40,6 +40,10 @@ struct BackendSchema: Identifiable, Hashable, Sendable {
         if let tokenField = oauthConfig?.tokenFieldName {
             oauthHidden.insert(tokenField)
         }
+        if name == "pcloud" {
+            // The authorization step owns the host and uses the bundled rclone client.
+            oauthHidden.formUnion(["hostname", "client_id"])
+        }
         return fields.filter { spec in
             spec.hide == 0 && !oauthHidden.contains(spec.name)
         }

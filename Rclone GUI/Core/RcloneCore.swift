@@ -55,13 +55,17 @@ public actor RcloneCore {
         "job/status", "core/stats", "core/bwlimit", "core/version",
     ]
 
+    nonisolated static func isSensitiveRPC(_ method: String) -> Bool {
+        method.hasPrefix("config/") || method == "bridge/copyurl" || method == "bridge/pcloud-exchange"
+    }
+
     /// Send a raw RPC call. Lazily initializes the engine on first use.
     public func rpcRaw(_ method: String, _ inputJSON: String = "{}") async throws -> String {
         try await ensureInit()
         let started = Date()
         let verbose = !Self.quietPollingMethods.contains(method)
         if verbose {
-            let inputPreview = inputJSON.count > 200 ? String(inputJSON.prefix(200)) + "…" : inputJSON
+            let inputPreview = Self.isSensitiveRPC(method) ? "[redacted]" : String(inputJSON.prefix(200))
             await LogService.shared.log(
                 .debug,
                 category: "rpc",
@@ -84,7 +88,7 @@ public actor RcloneCore {
             await LogService.shared.log(
                 .error,
                 category: "rpc",
-                message: "✗ \(method) FAILED in \(ms)ms : \(error.localizedDescription)"
+                message: "✗ \(method) FAILED in \(ms)ms : \(Self.isSensitiveRPC(method) ? "[redacted]" : error.localizedDescription)"
             )
             throw error
         }

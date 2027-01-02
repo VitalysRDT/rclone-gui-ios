@@ -92,7 +92,12 @@ struct ConfigCreateFlow {
                 throw ConfigCreateFlowError.tooManyQuestions
             }
             let softError = (response.error?.isEmpty == false) ? response.error : nil
-            guard let answer = await ask(option, softError) else {
+            // pCloud has just exchanged the code. Starting another browser flow
+            // here would wait for a desktop loopback callback on this device.
+            let keepPCloudToken = type == "pcloud" && option.name == "config_refresh_token"
+                && parameters["token"]?.isEmpty == false
+            let reply = keepPCloudToken ? "false" : await ask(option, softError)
+            guard let answer = reply else {
                 throw ConfigCreateFlowError.cancelled
             }
             answered += 1
