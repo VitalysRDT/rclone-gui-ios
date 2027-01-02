@@ -8,9 +8,13 @@ struct URLImportSheet: View {
 
     @Environment(\.dismiss) private var dismiss
     @State private var link = ""
-    @State private var filename = ""
+    @State private var customName: String?
     @State private var saving = false
     @State private var error: String?
+
+    // Derive the suggestion from the complete URL on each render. Incremental
+    // input can skip intermediate onChange values when the keyboard is busy.
+    private var filename: String { customName ?? URLImport.suggestedName(for: link) }
 
     private var request: URLImport? { URLImport(link: link, filename: filename) }
 
@@ -24,10 +28,8 @@ struct URLImportSheet: View {
                         .textInputAutocapitalization(.never)
                         #endif
                         .autocorrectionDisabled()
-                        .onChange(of: link) { old, new in
-                            if filename.isEmpty || filename == URLImport.suggestedName(for: old) {
-                                filename = URLImport.suggestedName(for: new)
-                            }
+                        .onChange(of: link) {
+                            if customName?.isEmpty == true { customName = nil }
                             error = nil
                         }
                     if !link.isEmpty && URLImport.parse(link) == nil {
@@ -40,7 +42,10 @@ struct URLImportSheet: View {
                 }
                 Section {
                     Label { Text(verbatim: "\(remote):\(folder)") } icon: { Image(systemName: "folder") }
-                    TextField("Nom du fichier", text: $filename)
+                    TextField("Nom du fichier", text: Binding(
+                        get: { filename },
+                        set: { customName = $0 }
+                    ))
                         .rgNoAutocap()
                         .autocorrectionDisabled()
                         .onChange(of: filename) { error = nil }

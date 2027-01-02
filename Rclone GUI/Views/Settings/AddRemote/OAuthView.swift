@@ -13,8 +13,8 @@
 //      based on `tokenFieldName`.
 //   5. Write the value into `WizardState.fieldValues[tokenFieldName]`.
 //
-//  The view is intentionally provider-agnostic: every backend uses the
-//  same UI shell and pulls its tutorial from the static config.
+//  pCloud uses a separate code exchange and region picker. Other providers
+//  share the manual guide described above.
 //
 
 import SwiftUI

@@ -27,6 +27,13 @@ struct URLImportTests {
         #expect(URLImport(link: "https://example.org/", filename: name) == nil)
     }
 
+    @Test func typingACompleteLinkKeepsTheExtension() {
+        let link = "https://example.org/input.txt?sig=sample"
+        let suggestions = (0...link.count).map { URLImport.suggestedName(for: String(link.prefix($0))) }
+        #expect(suggestions.last == "input.txt")
+        #expect(suggestions.suffix(12).allSatisfy { $0 == "input.txt" })
+    }
+
     @Test func hidesSensitivePayloads() {
         for method in ["bridge/copyurl", "bridge/pcloud-exchange", "config/create", "config/update"] {
             #expect(RcloneCore.isSensitiveRPC(method))
