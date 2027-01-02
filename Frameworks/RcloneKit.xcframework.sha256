@@ -11,5 +11,5 @@
 # tranche simulateur (BUILD_IOS_SIMULATOR=1) est un confort de dev, hors garantie.
 #
 # format : <slice>  <sha256>
-ios-arm64    f9a58b89952faac6c8892bd83cc05e230550b4985c6961328a9a7bf13dde3c67
-macos-arm64  3279006d2b0f513a76349e2b28ee90ec54e8161fecbdd7c42e18e9d1c26eb740
+ios-arm64  bd9a99b38085a932db3c4eaf454c5b5bd3a6b406e2b2df16f42436f27fe61fa2
+macos-arm64  1686d4c08abd4195690f4aeda3e48574d71dbd57cd230afb6778c9fc958ef6d5
